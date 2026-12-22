@@ -1,0 +1,28 @@
+A 사실표 PROV       8줄  상태 칸: {'2차': 7, '미확인': 1}
+B 막대 배열 M       7개  (천 달러 단위)
+C 거르기 사전 mins  6개  (달러 단위)
+D 계좌 크기별 표    9줄  (마지막 줄은 지수 ETF)
+
+제공사별 최소 금액(천 달러). - = 그 사본에 줄이 없다
+                 A       B       C       D
+Fidelity        1/5       1       1       1
+Public            1       1       1       1
+Frec             20      20      20      20
+Schwab          100     100     100     100
+Vanguard        250     250       -     250
+Wealthfront   5/100   5/100   5/100   5/100
+KB증권          KRW       -       -     KRW
+NH투자증권      KRW       -       -       -
+
+막대 배열의 범위: 135만 원 ~ 3.38억 원
+계좌 크기로 거르기(C 사본 기준)
+     675만 원: 3개 
+   2,700만 원: 4개 
+    1.35억 원: 6개 
+    3.38억 원: 6개 · Vanguard 는 사전에 없어 빠진다
+    4.05억 원: 6개 · Vanguard 는 사전에 없어 빠진다
+환율 상수 1350 이 적힌 곳:
+  build_site.py: 2번
+  update/pipeline_kr/build_data_kr.py: 1번
+  assets/kr_panels.js: 1번
+  assets/i18n_kr.js: 2번

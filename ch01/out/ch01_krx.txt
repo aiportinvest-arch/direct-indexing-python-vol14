@@ -1,0 +1,13 @@
+SYMMAP 미국 기호 17개 → 국내 이름 15개
+  둘이 하나로: JEPI + DFAC → TIME 코스피액티브
+  둘이 하나로: AVUS + ARKK → MIDAS 코스피액티브
+screens.js  원본  46644자 → 변환  47388자  kr_screens.js 와 같음=True  바뀐 줄 36
+screens2.js  원본  18398자 → 변환  18380자  kr_screens2.js 와 같음=True  바뀐 줄 14
+screens3.js  원본   8371자 → 변환   8395자  kr_screens3.js 와 같음=True  바뀐 줄 4
+screens4.js  원본  27756자 → 변환  27979자  kr_screens4.js 와 같음=True  바뀐 줄 15
+screens5.js  원본  56152자 → 변환  56487자  kr_screens5.js 와 같음=False  바뀐 줄 33
+    69줄만 다름: 변환 …S.open('book8')}},true…  사본 …S.open('book15')}},true…
+원본: usd=x=>(x<0?'-$':'$')+Math.abs(Math.round(x)).toLocaleString('en-US');
+변환: krwFmt=v=>v>=1e8?(v/1e8).toFixed(2).replace(/\.?0+$/,'')+'억 원':Math.round(v/1e4).toLocaleString('ko-KR')+'만 원',usd=x=>(x<0?'-':'')+krwFmt(Math.abs(x)*1350);
+kr_screens5.js 의 칸 이름: 계좌 크기($)
+i18n_kr.js 규칙 있음: True → 화면: 계좌 크기(원)
