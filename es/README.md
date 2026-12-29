@@ -1,4 +1,4 @@
-# Direct Indexing: construya su cuenta solo hasta donde llega la evidencia — código de la edición de código en Python, tomo 14
+# Direct Indexing: construya su cuenta solo hasta donde llega la evidencia — código de la edición de código en Python, tomo 13
 
 Autor: Jason Lee. Scripts de los experimentos y sus resultados, una carpeta por capítulo.
 

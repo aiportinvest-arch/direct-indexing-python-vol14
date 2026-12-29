@@ -1,4 +1,4 @@
-# Direct Indexing: Build Your Account Only as Far as the Evidence Goes — code of the Python Code Edition, Volume 14
+# Direct Indexing: Build Your Account Only as Far as the Evidence Goes — code of the Python Code Edition, Volume 13
 
 Author: Jason Lee. Experiment scripts and their output, one folder per chapter.
 
