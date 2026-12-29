@@ -1,0 +1,31 @@
+referencia KODEX 200: Sharpe 0.53, volatilidad anual 33.6%
+  dif. acierto     IR       TE  veredicto
+ +0.225   61%   -0.08    26.8%  superior          PLUS 고배당주
+ +0.154   45%   -0.20    28.7%  indistinguible    TIGER 로우볼
+ +0.151   49%   -0.16    27.4%  indistinguible    파워 고배당저변동성
+ +0.147   66%   +0.09    19.2%  superior          TIGER 모멘텀
+ +0.139   71%   +0.62     9.0%  superior          RISE ESG사회책임투자
+ +0.118   43%   -0.22    27.5%  indistinguible    KODEX 고배당주
+ +0.087   71%   +0.28    14.6%  indistinguible    KODEX 모멘텀주
+ +0.049   28%   +0.03    10.1%  indistinguible    KODEX 가치주
+ +0.030   47%   -0.03     9.8%  indistinguible    KODEX 우량주
+ +0.014   57%   -0.25    24.1%  indistinguible    KODEX 코리아배당성장
+ +0.006   83%   +0.12     1.5%  indistinguible    TIGER 200
+ +0.001   60%   +0.00     1.7%  indistinguible    RISE 200
+ -0.012   47%   -0.30     7.0%  indistinguible    MIDAS 코스피액티브
+ -0.080   40%   -0.67     6.2%  indistinguible    KODEX 코스피
+ -0.128   29%   -0.41    10.6%  inferior          TIME 코스피액티브
+ -0.303   21%   -0.80    13.4%  inferior          KODEX Top10동일가중
+16 ETF en total: {'superior': 3, 'indistinguible': 11, 'inferior': 2} 
+  → todos iguales a los veredictos guardados
+9 en el código: Sharpe sobre la referencia 8, no sobre ella 1, superior 1
+10 con TIGER momentum: Sharpe sobre la referencia 9, no sobre ella 1, superior 2
+diferencia de +0.10 o más pero no superior: 파워 고배당저변동성 (acierto 49%), TIGER 로우볼 (acierto 45%), KODEX 고배당주 (acierto 43%)
+
+umbral de Sharpe / umbral de acierto → lista de superiores
+  0.05 / 60% → KODEX 모멘텀주, TIGER 모멘텀, PLUS 고배당주, RISE ESG사회책임투자
+  0.10 / 60% → TIGER 모멘텀, PLUS 고배당주, RISE ESG사회책임투자
+  0.15 / 60% → PLUS 고배당주
+  0.10 / 55% → TIGER 모멘텀, PLUS 고배당주, RISE ESG사회책임투자
+  0.10 / 65% → TIGER 모멘텀, RISE ESG사회책임투자
+  0.10 / 70% → RISE ESG사회책임투자

@@ -1,0 +1,15 @@
+HTML default 10.3 → playback position 7/19 → slider 10.40
+  slider 10.30: account $29,733 = KRW 40.14M, deviation 16.8% (16.81%)
+  slider 10.40: account $32,860 = KRW 44.36M, deviation 15.3% (15.33%)
+
+slider     account    N deviation   cash left  at 0
+    9.90  KRW 26.91M   50    20.43%   KRW 5.50M    24
+   10.40  KRW 44.36M   20     6.27%   KRW 2.78M     2
+   10.40  KRW 44.36M   50    15.33%   KRW 6.80M    16
+   10.40  KRW 44.36M  100    19.36%   KRW 8.59M    46
+   11.00  KRW 80.83M   50     7.44%   KRW 6.02M     3
+   12.00 KRW 219.72M   50     2.70%   KRW 5.93M     1
+   13.70  KRW 1.203B   50     0.62%   KRW 7.40M     0
+
+five highest share prices among the top 50: KRW 1,679,000, KRW 1,355,000, KRW 1,112,999, KRW 774,000, KRW 676,999
+cost of one share of each of the top 50: KRW 13.62M

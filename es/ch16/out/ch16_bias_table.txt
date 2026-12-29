@@ -1,0 +1,17 @@
+lista de control 10 filas · grados de impacto: Alto 3 · Media 5 · No verificado 1 · Baja 1
+  [simulaciones de acciones] 4 filas
+    Sesgo de anticipación (Alto), Sesgo de supervivencia (Alto), Características del período (Alto), Simplificación de la ley tributaria (Media)
+  [desempeño y veredicto de ETF] 2 filas
+    Arbitrariedad de los criterios preestablecidos (Media), Selección de ETF (Media)
+  [ambos] 2 filas
+    Un solo período (Media), Condiciones de uso de los datos (No verificado)
+  [pantallas de hechos y costos] 2 filas
+    Comisiones (Baja), Fuente secundaria (Media)
+
+tabla de estado de datos 7 filas: Disponible 3 · No posible 3 · No verificado 1
+filas cuyo resultado empieza con '200,': ['Componentes y pesos del índi', 'Precios y dividendos de acci']
+conteos reales: componentes 199 → con precios 199 → datos 2 años 197 → los 5 años 188
+11 acciones fuera del grupo de 5 años (inicio de precios más reciente primero): Dalba Global(2025-05), LG CNS(2025-02), Sanil Electric(2024-07), HD Hyundai Marine Solution(2024-05), APR(2024-02), EcoPro Materials(2023-11), Doosan Robotics(2023-10), ISU Specialty Chemical(2023-05), OCI(2023-05), LG Energy Solution(2022-01), SK Square(2021-11)
+peso actual de las excluidas: 3.8%
+
+texto de la fila de selección de ETF: 17 · lista sellada 16 + 1 referencia = 17 · filas en la tabla de desempeño 17

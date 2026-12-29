@@ -1,0 +1,33 @@
+199 stocks, 52 sub-industries, 0 stocks differ from the stored sector
+
+sub-industries matching two or more big sectors (the first wins)
+  Electrical equipment 1.25%: Info. Technology(Electrical equipment) > Industrials(electric)
+  Auto parts 1.16%: Industrials(Auto parts) > Cons. Discretion.(automobile)
+  Electric utilities 0.40%: Industrials(electric) > Utilities(util)
+  Trading & distribution 0.12%: Industrials(trading) > Cons. Staples(sales)
+  Gas utilities 0.06%: Energy(gas) > Utilities(util)
+
+stocks that match no keyword and become 'Other'
+  Household appliances: Coway (0.23%)
+  Commercial services: S-1 (0.10%)
+  Health equipment: SD Biosensor (0.01%)
+  Handsets: Young Poong (0.00%)
+
+places where the names alone mislead
+  KEPCO: Electric utilities → Industrials (0.32%)
+  KOGAS: Gas utilities → Energy (0.06%)
+  Korea District Heating: Multi-utilities → Utilities (0.01%)
+  NAVER: Interactive media → Cons. Discretion. (0.85%)
+  Kakao: Interactive media → Cons. Discretion. (0.42%)
+  LG Energy Solution: Electrical products → Industrials (0.59%)
+  SK Square: Semiconductors → Info. Technology (2.45%)
+
+sector weights% with the four moved     by rule    moved
+  Info. Technology                   65.23    63.98
+  Industrials                        11.41    12.26
+  Cons. Discretion.                   4.69     3.42
+  Health Care                         2.59     2.60
+  Energy                              1.43     1.37
+  Communication                       0.97     2.24
+  Other                               0.34     0.33
+  Utilities                           0.01     0.47

@@ -1,0 +1,20 @@
+recorded hash 5cbc48552d16ec0866d9c0a12939f608 …
+rebuilt value 5cbc48552d16ec0866d9c0a12939f608 … match
+
+[Change just one thing]
+  net asset floor 100 → 500            49566ead9f694bcb
+  one period added to the rule text    e98fc3acc312fbba
+  first ETF market value +100M won     0d81899df77065e2
+  seal time set to another day         5cbc48552d16ec08 (same)
+  candidate list emptied               5cbc48552d16ec08 (same)
+
+[Rule sentence] same as the source header text: True
+  sentence: 유형별 시가총액 최대 1개(같은 지수는 최대 2개)
+  type table in code: 12 types; types whose maximum is 2: 같은 지수 ETF(점검), 저변동, 모멘텀, 배당, 액티브(국내 주식)
+  types that actually got 2: 같은 지수 ETF(점검), 저변동, 모멘텀, 배당, 액티브(국내 주식)
+  types that got none: 액티브(옵션 인컴)
+  of 42 candidates examined, 26 lacked history; 16 picked
+
+[Screen copy] hash ingredients missing: ['rule']
+  seal time: 2026-11-23T14:27:47  verdict criteria: {'win_up': 0.6, 'win_dn': 0.4, 'd_sharpe': 0.1}
+  does the verdict line read the criteria of the seal file: False (0.10, 0.60, 0.40 are typed in)

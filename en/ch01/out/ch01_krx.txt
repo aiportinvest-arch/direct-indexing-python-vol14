@@ -1,0 +1,13 @@
+SYMMAP: 17 US symbols → 15 Korean names
+  two into one: JEPI + DFAC → TIME 코스피액티브
+  two into one: AVUS + ARKK → MIDAS 코스피액티브
+screens.js  original  46644 chars → converted  47388 chars  same as kr_screens.js=True  lines changed 36
+screens2.js  original  18398 chars → converted  18380 chars  same as kr_screens2.js=True  lines changed 14
+screens3.js  original   8371 chars → converted   8395 chars  same as kr_screens3.js=True  lines changed 4
+screens4.js  original  27756 chars → converted  27979 chars  same as kr_screens4.js=True  lines changed 15
+screens5.js  original  56152 chars → converted  56487 chars  same as kr_screens5.js=False  lines changed 33
+    only line 69 differs: converted …S.open('book8')}},true…  copy …S.open('book15')}},true…
+original: usd=x=>(x<0?'-$':'$')+Math.abs(Math.round(x)).toLocaleString('en-US');
+converted: krwFmt=v=>v>=1e8?(v/1e8).toFixed(2).replace(/\.?0+$/,'')+'억 원':Math.round(v/1e4).toLocaleString('ko-KR')+'만 원',usd=x=>(x<0?'-':'')+krwFmt(Math.abs(x)*1350);
+field label in kr_screens5.js: 계좌 크기($)
+rule present in i18n_kr.js: True → on screen: 계좌 크기(원)

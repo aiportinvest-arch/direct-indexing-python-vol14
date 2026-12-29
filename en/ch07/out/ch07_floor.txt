@@ -1,0 +1,28 @@
+rule            TE%  ann.gap%p  corr
+fixed weights     8.71     21.05  0.9833
+fixed shares      4.82      0.11  0.9949
+start weights    14.43     27.67  0.9801
+
+TE% by N            fixed wgt  fixed shs
+  N=10   wgt  70.3%    16.85     15.38
+  N=20   wgt  78.2%    13.43     10.56
+  N=50   wgt  89.6%    10.00      6.29
+  N=100  wgt  96.8%     8.93      4.90
+  N=150  wgt  99.2%     8.74      4.81
+  N=197  wgt 100.0%     8.71      4.82
+
+split into halves             fixed wgt  fixed shs
+  first half  2024-11-26~2025-11-25     9.23      2.67
+  second half 2025-11-26~2026-11-20     8.17      6.27
+
+weights backed out with fixed shares%  first  middle  last(today)
+  Samsung Electronics       23.9     25.2      33.8
+  SK Hynix                   8.9     15.9      24.2
+  SK Square                  0.7      1.5       2.5
+  KB Financial               2.6      2.0       1.8
+
+two largest days (fixed shares)  KODEX 200%  portfolio%  gap%p
+  2026-07-31                  24.17     19.93   -4.24
+  2026-08-03                  -8.93     -5.72    3.20
+  without those two days, fixed weights 7.70%
+  without those two days, fixed shares 2.91%

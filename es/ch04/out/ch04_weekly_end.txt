@@ -1,0 +1,27 @@
+puntos semanales 262, etiquetas 2021-11-26 ~ 2026-11-27
+última fecha en los precios 2026-11-23, fecha de la pantalla 2026-11-23
+
+[Valor final] valor guardado → texto en pantalla (antes de redondear)
+  2.1066 → KRW 2,110 (KRW 2,106.6)  KODEX 200
+  1.2911 → KRW 1,290 (KRW 1,291.1)  KODEX Top10동일가중
+  1.9301 → KRW 1,930 (KRW 1,930.1)  TIGER 로우볼
+  2.1476 → KRW 2,150 (KRW 2,147.6)  KODEX 우량주
+  2.2099 → KRW 2,210 (KRW 2,209.9)  KODEX 가치주
+  1.6821 → KRW 1,680 (KRW 1,682.1)  TIME 코스피액티브
+
+[Fechas] barra antigua max=260 → d[259] = 2026-11-13 (valor 2.3735)
+       reproductor nuevo, último d[261] = 2026-11-27 (valor 2.1066)
+
+[Por período] rend. anual / volatilidad / Sharpe de pantalla / Sharpe con media aritmética / caída
+  1a  33.8% / 49.6% /  0.62 /  0.78 / -49.6%  KODEX 200
+  3a  32.4% / 32.4% /  0.91 /  0.94 / -49.6%  KODEX 200
+  5a  15.6% / 27.0% /  0.48 /  0.57 / -49.6%  KODEX 200
+  tabla de 5 años (diaria)  Sharpe 0.53, caída -50.1%
+  1a   9.2% / 24.2% /  0.27 /  0.37 / -16.3%  TIGER 로우볼
+  3a  22.4% / 18.6% /  1.05 /  1.03 / -16.3%  TIGER 로우볼
+  5a  14.0% / 16.2% /  0.69 /  0.72 / -16.3%  TIGER 로우볼
+  tabla de 5 años (diaria)  Sharpe 0.69, caída -16.8%
+  1a   1.5% / 27.4% / -0.05 /  0.09 / -29.1%  PLUS 고배당주
+  3a  25.9% / 22.5% /  1.03 /  1.01 / -29.1%  PLUS 고배당주
+  5a  17.1% / 19.9% /  0.72 /  0.75 / -29.1%  PLUS 고배당주
+  tabla de 5 años (diaria)  Sharpe 0.76, caída -29.1%

@@ -1,0 +1,19 @@
+197 acciones, 2024-11-25~2026-11-20 (483 días hábiles)
+
+config.   ventas   pérd.   costo   mant.    antes guardado
+N=100  -5%  124   8.99%  0.095%  265.4%  -18.6%p igual
+N=100 -10%   66   3.94%  0.023%  265.4%   -1.8%p igual
+N=197  -5%  269   9.12%  0.096%  257.6%  -18.0%p igual
+N=197 -10%  160   4.27%  0.025%  257.6%   -1.8%p igual
+
+N=100, -5%: 124 ventas, 118 recompradas
+  meses con más ventas: 2024-11: 29, 2024-12: 27, 2025-03: 14
+  recompras que devolvieron menos acciones: 63
+  valor final de las acciones faltantes, total -18.4%p
+    2024-11-29 SK hynix -15.43%p
+    2024-11-29 SK Square -1.76%p
+    2024-11-29 Samsung Electronics -0.71%p
+
+cuenta que mantiene 265.4%, KODEX 200 133.1%
+  aporte: SK hynix 134.3%p, Samsung Electronics 81.0%p
+  acciones de las 100 que subieron más que KODEX 200: 17

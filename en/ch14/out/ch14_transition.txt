@@ -1,0 +1,26 @@
+starting values: value $500,000, cost basis $300,000, 4 years, 6% a year
+step of the tax-free allowance slider: $1,000
+  Korean minority holder: rate 0% · chip $0 → slider $0 ($0)
+    at once $0 · spread $0 · by year [0, 0, 0, 0]
+  overseas stocks: rate 22% · chip $1,800 → slider $2,000 ($2,000)
+    at once $43,560 · spread $52,542 · by year [10560, 12210, 13959, 15813]
+  US resident: rate 20% · chip $0 → slider $0 ($0)
+    at once $40,000 · spread $49,365 · by year [10000, 11500, 13090, 14775]
+
+KRW 2.5M = $1,852
+  tax when moving at once: $43,593 with KRW 2.5M, $43,560 with the slider value KRW 2.7M
+
+spread-out tax discounted to today (overseas stocks, 22%)
+  discount rate   0%: $52,542  versus at once $8,982
+  discount rate   3%: $50,043  versus at once $6,483
+  discount rate   6%: $47,779  versus at once $4,219
+  discount rate   8%: $46,386  versus at once $2,826
+  discount rate  10%: $45,077  versus at once $1,517
+
+with a 0% annual return only the effect of using the allowance several times remains
+   2 years: $43,120  ($440 less than at once)
+   4 years: $42,240  ($1,320 less than at once)
+  10 years: $39,600  ($3,960 less than at once)
+
+money in hand if everything is sold in year 4
+  at once $524,886 · spread $528,852 · difference $3,966

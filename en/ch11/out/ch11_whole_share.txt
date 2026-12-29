@@ -1,0 +1,33 @@
+as of 2026-11-23, top 100 stocks by weight, US$1 = KRW 1,350
+first state: account KRW 26.91M, 50 stocks → gap 20.43%
+  cash KRW 5.50M (20.43%), stocks that cannot be bought: 24
+    short 2.21%p: SK hynix (1 share KRW 1.11M)
+    short 1.90%p: Samsung Electro-Mech. (1 share KRW 0.77M)
+    short 1.09%p: Samsung SDI (1 share KRW 0.40M)
+    short 0.88%p: Hyundai Mobis (1 share KRW 0.32M)
+
+sld      account       gap  no |    top-up    cash
+8.5    KRW 6.64M    44.27%  43 |    24.97%   0.09%
+9.5   KRW 18.04M    25.55%  30 |    12.87%   0.03%
+9.9   KRW 26.91M    20.43%  24 |     8.80%   0.02%
+10.5  KRW 49.03M    13.55%  12 |     4.19%   0.00%
+11.0  KRW 80.83M     7.44%   3 |     3.55%   0.00%
+12.0 KRW 219.72M     2.70%   1 |     1.16%   0.00%
+13.1 KRW 660.07M     0.94%   0 |     0.47%   0.00%
+
+by number of stocks (accounts KRW 26.91M / KRW 220M, whole shares)
+  N=10     6.75% (cannot buy  1)  /  0.80% (0)
+  N=20    12.63% (cannot buy  6)  /  1.33% (0)
+  N=30    13.70% (cannot buy 11)  /  1.85% (0)
+  N=50    20.43% (cannot buy 24)  /  2.70% (1)
+  N=75    22.87% (cannot buy 43)  /  4.07% (4)
+  N=100   23.71% (cannot buy 65)  /  4.63% (9)
+
+from these amounts the gap never exceeds the limit again (50 stocks)
+    10% or less: from KRW 69.57M
+     5% or less: from KRW 144.37M
+     2% or less: from KRW 404.38M
+     1% or less: from KRW 839.12M
+
+first state of the 'by account size' screen (KRW 40.14M)
+  gap 16.8%, cash KRW 6.75M, cannot buy 17

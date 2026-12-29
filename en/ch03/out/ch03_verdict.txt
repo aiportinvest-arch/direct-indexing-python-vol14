@@ -1,0 +1,31 @@
+benchmark KODEX 200: Sharpe 0.53, annual volatility 33.6%
+  diff   win      IR       TE  verdict
+ +0.225   61%   -0.08    26.8%  outperform        PLUS 고배당주
+ +0.154   45%   -0.20    28.7%  indistinguishable TIGER 로우볼
+ +0.151   49%   -0.16    27.4%  indistinguishable 파워 고배당저변동성
+ +0.147   66%   +0.09    19.2%  outperform        TIGER 모멘텀
+ +0.139   71%   +0.62     9.0%  outperform        RISE ESG사회책임투자
+ +0.118   43%   -0.22    27.5%  indistinguishable KODEX 고배당주
+ +0.087   71%   +0.28    14.6%  indistinguishable KODEX 모멘텀주
+ +0.049   28%   +0.03    10.1%  indistinguishable KODEX 가치주
+ +0.030   47%   -0.03     9.8%  indistinguishable KODEX 우량주
+ +0.014   57%   -0.25    24.1%  indistinguishable KODEX 코리아배당성장
+ +0.006   83%   +0.12     1.5%  indistinguishable TIGER 200
+ +0.001   60%   +0.00     1.7%  indistinguishable RISE 200
+ -0.012   47%   -0.30     7.0%  indistinguishable MIDAS 코스피액티브
+ -0.080   40%   -0.67     6.2%  indistinguishable KODEX 코스피
+ -0.128   29%   -0.41    10.6%  underperform      TIME 코스피액티브
+ -0.303   21%   -0.80    13.4%  underperform      KODEX Top10동일가중
+16 ETFs in total: {'outperform': 3, 'indistinguishable': 11, 'underperform': 2} 
+  → all the same as the stored verdicts
+9 hard-coded: Sharpe above benchmark 8, not above 1, outperform 1
+10 with TIGER momentum: Sharpe above benchmark 9, not above 1, outperform 2
+difference of +0.10 or more but not outperform: 파워 고배당저변동성 (win 49%), TIGER 로우볼 (win 45%), KODEX 고배당주 (win 43%)
+
+Sharpe threshold / win-rate threshold → outperform list
+  0.05 / 60% → KODEX 모멘텀주, TIGER 모멘텀, PLUS 고배당주, RISE ESG사회책임투자
+  0.10 / 60% → TIGER 모멘텀, PLUS 고배당주, RISE ESG사회책임투자
+  0.15 / 60% → PLUS 고배당주
+  0.10 / 55% → TIGER 모멘텀, PLUS 고배당주, RISE ESG사회책임투자
+  0.10 / 65% → TIGER 모멘텀, RISE ESG사회책임투자
+  0.10 / 70% → RISE ESG사회책임투자

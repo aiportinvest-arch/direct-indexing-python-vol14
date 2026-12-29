@@ -1,0 +1,10 @@
+edge vanishes after costs (net edge): max difference 6e-17 same
+after-tax scenario (long-term 0%): max difference 1e-10 same
+after-tax scenario (long-term 20%): max difference 1e-10 same
+after-tax scenario (long-term 22%): max difference 1e-10 same
+three approaches (end values): max difference 0e+00 same
+
+values produced by the screen functions:
+  net edge bars [0.4, -0.5, -0.3, 0.05, -0.35]
+  after tax (22%) KRW 678.42M, KRW 633.32M, KRW 700.11M
+  three approaches KRW 528.65M, KRW 502.09M, KRW 531.13M

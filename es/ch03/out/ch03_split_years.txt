@@ -1,0 +1,15 @@
+diferencia de Sharpe (ETF − KODEX 200), cada año hasta ese mes
+          22-11  23-11  24-11  25-11  26-11   5 a.  años delante
+고배당주      +0.99  +0.19  +1.64  -0.49  -0.61  +0.225  3/5
+모멘텀       +0.86  +0.10  +1.08  +0.12  -0.42  +0.147  4/5
+ESG사회책    -0.03  -0.14  +0.71  -0.21  +0.16  +0.139  2/5
+로우볼       +0.99  -0.29  +1.09  -0.22  -0.38  +0.154  2/5
+코스피액티브    -0.15  -0.33  +0.30  -0.50  -0.15  -0.128  1/5
+rendimiento de KODEX 200 (%): -18.7, +9.5, +0.9, +66.3, +37.3
+
+proporción de rendimientos de 1 año por encima de KODEX 200
+  고배당주    ventanas móviles 948, 61.5% (guardado 61.5), sin traslape 3/5
+  모멘텀     ventanas móviles 938, 66.4% (guardado 66.4), sin traslape 4/5
+  ESG사회책  ventanas móviles 948, 70.6% (guardado 70.6), sin traslape 3/5
+  로우볼     ventanas móviles 948, 44.9% (guardado 44.9), sin traslape 2/5
+  코스피액티브  ventanas móviles 948, 28.6% (guardado 28.6), sin traslape 1/5

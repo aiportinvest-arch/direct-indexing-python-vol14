@@ -1,0 +1,30 @@
+datos al 2026-11-23 · 100 de mayor peso · los precios son cierres en wones ÷ 1350
+valor inicial: control 10.3 → exp = $29,733 = KRW 40.14M, 50 acciones
+  desviación 16.8% · efectivo sobrante KRW 6.75M · acciones que no se pueden comprar 17
+  desviación menos proporción de efectivo = 5.55e-17  (solo se redondea hacia abajo: son iguales)
+  tres que no se pueden comprar con mayor monto objetivo:
+    Samsung Electro-Mechanics: objetivo KRW 764,059 < 1 acción KRW 774,000
+    Hanwha Aerospace: objetivo KRW 350,567 < 1 acción KRW 605,000
+    SK: objetivo KRW 292,124 < 1 acción KRW 462,000
+
+al agrandar la cuenta (50 acciones)
+    KRW 6.64M  desv.  44.3%  efvo. KRW 2.94M  sin comprar 43
+   KRW 18.04M  desv.  25.6%  efvo. KRW 4.61M  sin comprar 30
+   KRW 40.14M  desv.  16.8%  efvo. KRW 6.75M  sin comprar 17
+     KRW 133M  desv.   5.3%  efvo. KRW 7.06M  sin comprar  2
+     KRW 362M  desv.   2.5%  efvo. KRW 9.15M  sin comprar  1
+   KRW 1,203M  desv.   0.6%  efvo. KRW 7.40M  sin comprar  0
+
+cambiando el número de acciones con KRW 40.14M
+   10 acciones  desviación   3.0%  sin comprar  0
+   20 acciones  desviación   7.4%  sin comprar  2
+   30 acciones  desviación  11.6%  sin comprar  7
+   50 acciones  desviación  16.8%  sin comprar 17
+   75 acciones  desviación  17.3%  sin comprar 31
+  100 acciones  desviación  18.1%  sin comprar 50
+
+cuenta que mantiene la desviación bajo 5%
+   10 acciones: KRW 54.18M
+   30 acciones: KRW 121M
+   50 acciones: KRW 140M
+  100 acciones: KRW 220M

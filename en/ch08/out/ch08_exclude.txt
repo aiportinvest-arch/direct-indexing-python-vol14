@@ -1,0 +1,37 @@
+floor (nothing removed) 8.707%
+single exclusion     wgt%   recomp.   stored  above floor%p
+  Info. Technology    65.21   32.805   32.805   24.10
+  Industrials         11.43   10.276   10.276    1.57
+  Financials           9.21    9.983    9.983    1.28
+  Cons. Discretion.    4.70    9.141    9.141    0.43
+  Health Care          2.60    8.896    8.896    0.19
+  Materials            2.23    8.822        -    0.11
+  Cons. Staples        1.87    8.824        -    0.12
+  Energy               1.43    8.804        -    0.10
+  Communication        0.97    8.773        -    0.07
+  Other                0.34    8.717        -    0.01
+  Utilities            0.01    8.708        -    0.00
+
+26 combinations, of which 10 with two sectors
+  combination        wgt%    true   screen  floor-once
+  IT·Ind              76.6   35.54    34.38    33.26
+  IT·Fin              74.4   32.10    34.29    33.17
+  IT·Disc             69.9   33.23    34.05    32.92
+  IT·HC               67.8   32.37    33.99    32.86
+  Ind·Fin             20.6   13.08    14.33    11.38
+  Ind·Disc            16.1   11.42    13.75    10.65
+  Ind·HC              14.0   10.92    13.59    10.44
+  Fin·Disc            13.9   11.09    13.54    10.36
+  Fin·HC              11.8   10.63    13.37    10.15
+  Disc·HC              7.3    9.53    12.76     9.32
+  three or more sectors: the three largest true values
+  IT·Ind·Fin·Disc     90.6   37.07    36.95    33.73
+  IT·Ind·Disc         81.3   36.94    35.57    33.37
+  IT·Ind·Disc·HC      83.9   36.69    36.67    33.42
+
+mean absolute error%p       screen  floor-once
+  all combinations  26 cases   2.21     1.63
+  with IT           15 cases   1.82     1.63
+  without IT        11 cases   2.75     1.63
+combinations where the screen value is below the true value: 4
+largest error over the 26 cases from the 7×7 covariance 1e-12%p

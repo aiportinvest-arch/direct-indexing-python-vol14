@@ -1,0 +1,28 @@
+A tabla de hechos PROV 8 filas  estado: {'Secundaria': 7, 'No verificado': 1}
+B arreglo de barras M  7 elementos (miles de dólares)
+C diccionario mins     6 elementos (dólares)
+D tabla por cuenta     9 filas  (la última es un ETF de índice)
+
+mínimo por proveedor (miles de dólares). - = la copia no tiene la fila
+                 A       B       C       D
+Fidelity        1/5       1       1       1
+Public            1       1       1       1
+Frec             20      20      20      20
+Schwab          100     100     100     100
+Vanguard        250     250       -     250
+Wealthfront   5/100   5/100   5/100   5/100
+KB Sec.         KRW       -       -     KRW
+NH Inv.         KRW       -       -       -
+
+rango del arreglo de barras: $1,000 a $250,000 = KRW 1.35M a KRW 338M
+filtro por tamaño de cuenta (copia C)
+  $  5,000: 3 casos 
+  $ 20,000: 4 casos 
+  $100,000: 6 casos 
+  $250,000: 6 casos - Vanguard no está en el diccionario y queda fuera
+  $300,000: 6 casos - Vanguard no está en el diccionario y queda fuera
+lugares donde está escrita la constante 1350:
+  build_site.py: 2
+  update/pipeline_kr/build_data_kr.py: 1
+  assets/kr_panels.js: 1
+  assets/i18n_kr.js: 2

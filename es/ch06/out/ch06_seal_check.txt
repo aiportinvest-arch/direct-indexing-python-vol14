@@ -1,0 +1,20 @@
+hash anotado  5cbc48552d16ec0866d9c0a12939f608 …
+valor rehecho 5cbc48552d16ec0866d9c0a12939f608 … coincide
+
+[Cambiando una sola cosa]
+  piso de patrimonio 100 → 500         49566ead9f694bcb
+  un punto al final de la regla        e98fc3acc312fbba
+  valor del primer ETF +100 M wones    0d81899df77065e2
+  hora del sello a otro día            5cbc48552d16ec08 (igual)
+  lista de candidatos vaciada          5cbc48552d16ec08 (igual)
+
+[Frase de la regla] igual al texto de cabecera: True
+  frase: 유형별 시가총액 최대 1개(같은 지수는 최대 2개)
+  tabla de tipos del código: 12 tipos; tipos con máximo 2: 같은 지수 ETF(점검), 저변동, 모멘텀, 배당, 액티브(국내 주식)
+  tipos que recibieron 2: 같은 지수 ETF(점검), 저변동, 모멘텀, 배당, 액티브(국내 주식)
+  tipos sin ninguno: 액티브(옵션 인컴)
+  de 42 candidatos vistos, 26 sin historia suficiente; 16 elegidos
+
+[Copia de pantalla] ingredientes del hash que faltan: ['rule']
+  hora del sello: 2026-11-23T14:27:47  criterios: {'win_up': 0.6, 'win_dn': 0.4, 'd_sharpe': 0.1}
+  la línea del veredicto lee los criteria del sello: False (0.10, 0.60 y 0.40 están escritos)

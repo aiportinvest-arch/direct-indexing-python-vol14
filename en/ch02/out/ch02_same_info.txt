@@ -1,0 +1,23 @@
+2024-11-25 2 years ago: top two 32.8%, IT 38.4%
+2025-11-25 just before test: top two 41.1%, IT 48.0%
+2026-11-20 today: top two 58.0%, IT 65.2%
+
+annual tracking error in the test period (%)
+(1) screen: today's weights, daily reset  (full replication, 197 stocks 8.17)
+  N=20   top N  12.77   stratified   8.72   optimized  19.47
+  N=50   top N   8.60   stratified   8.11   optimized  21.70
+  N=100  top N   7.95   stratified   8.12   optimized  21.96
+  N=150  top N   8.08   stratified   8.17   optimized  21.96
+(2) pre-test weights, daily reset  (full replication, 197 stocks 16.35)
+  N=20   top N   8.71   stratified  15.13   optimized  19.47
+  N=50   top N  11.92   stratified  16.01   optimized  21.70
+  N=100  top N  14.82   stratified  16.07   optimized  21.96
+  N=150  top N  15.96   stratified  16.04   optimized  21.96
+(3) pre-test weights, buy and hold  (full replication, 197 stocks 6.27)
+  N=20   top N  12.01   stratified   7.04   optimized   9.34
+  N=50   top N   7.41   stratified   6.74   optimized   9.86
+  N=100  top N   6.23   stratified   6.37   optimized   9.84
+  N=150  top N   6.23   stratified   6.30   optimized   9.84
+
+three days with the largest daily move of KODEX 200 in the test period
+  2026-07-31 +24.2%, 2026-03-04 -12.5%, 2026-07-28 -11.2%

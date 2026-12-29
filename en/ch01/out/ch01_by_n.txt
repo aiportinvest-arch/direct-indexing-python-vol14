@@ -1,0 +1,28 @@
+data as of 2026-11-23, 2-year window 2024-11-26 ~ 2026-11-20, stocks in calculation 197
+   N    ann. TE   weight    corr    a/√N
+  10    16.847%    70.3%  0.9705  27.17%
+  20    13.426%    78.2%  0.9767  19.21%
+  30    11.522%    83.3%  0.9790  15.68%
+  50    10.002%    89.6%  0.9813  12.15%
+  75     9.203%    94.2%  0.9825   9.92%
+ 100     8.926%    96.8%  0.9830   8.59%
+ 125     8.805%    98.3%  0.9832   7.68%
+ 150     8.741%    99.2%  0.9833   7.01%
+ 175     8.714%    99.8%  0.9833   6.49%
+ 197     8.707%   100.0%  0.9833   6.12%
+a = 85.909, slider start value=3 → N=50, floor (last N) 8.707%
+
+constituents 199, with prices 199, trading days in the 2-year window 483
+stocks with at least 95% of prices 197 (dropped 2)
+  N= 10  recomputed  16.847%  stored  16.847%  same
+  N= 20  recomputed  13.426%  stored  13.426%  same
+  N= 30  recomputed  11.522%  stored  11.522%  same
+  N= 50  recomputed  10.002%  stored  10.002%  same
+  N= 75  recomputed   9.203%  stored   9.203%  same
+  N=100  recomputed   8.926%  stored   8.926%  same
+  N=125  recomputed   8.805%  stored   8.805%  same
+  N=150  recomputed   8.741%  stored   8.741%  same
+  N=175  recomputed   8.714%  stored   8.714%  same
+  N=197  recomputed   8.707%  stored   8.707%  same
+largest difference 0.000%p
+sum of today's weights (original weights of the 197 stocks) 0.9981, weight of dropped stocks 0.0019

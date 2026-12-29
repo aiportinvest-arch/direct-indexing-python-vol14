@@ -1,0 +1,14 @@
+start week  KODEX 200     low vol   ETFs above KODEX 200
+2021-11-26   KRW  2,107  KRW  1,930    8 / 16
+2022-05-27   KRW  2,291  KRW  1,815    5 / 16
+2022-11-25   KRW  2,508  KRW  1,886    7 / 16
+2023-05-26   KRW  2,313  KRW  1,943    7 / 16
+2023-11-24   KRW  2,322  KRW  1,818    6 / 16
+2024-05-24   KRW  2,090  KRW  1,621    6 / 16
+2024-11-22   KRW  2,283  KRW  1,533    5 / 16
+2025-05-23   KRW  2,163  KRW  1,367    5 / 16
+2025-11-21   KRW  1,373  KRW  1,095    5 / 16
+2026-05-22   KRW    600  KRW    899   11 / 16
+
+of 261 starting weeks, low vol ends higher in: 40 (15%)
+started together on 2021-11-26, weeks with the low-vol line on top: 209, the last one 2026-01-02

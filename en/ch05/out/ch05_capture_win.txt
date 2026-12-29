@@ -1,0 +1,38 @@
+months 61: up months 32, down months 29
+the first month has 5 trading days from 2021-11-24, the last month runs to 2026-11-23
+
+monthly up down / daily up down / win rate  ETF
+ 100%  100% /   99%   99% /  83%  TIGER 200
+ 100%  100% /  100%   99% /  60%  RISE 200
+  90%   94% /   89%   90% /  40%  KODEX 코스피
+  86%  105% /   87%   92% /  21%  KODEX Top10동일가중
+  44%   26% /   47%   43% /  49%  파워 고배당저변동성
+  35%   16% /   38%   34% /  45%  TIGER 로우볼
+ 113%  107% /   96%   93% /  71%  KODEX 모멘텀주
+  82%   65% /   73%   68% /  66%  TIGER 모멘텀
+  99%   97% /   92%   91% /  47%  KODEX 우량주
+  91%   86% /   88%   87% /  28%  KODEX 가치주
+  47%   24% /   47%   41% /  61%  PLUS 고배당주
+  38%   20% /   39%   35% /  43%  KODEX 고배당주
+  52%   43% /   55%   53% /  57%  KODEX 코리아배당성장
+ 105%   90% /  101%   97% /  71%  RISE ESG사회책임투자
+  93%  100% /   90%   92% /  29%  TIME 코스피액티브
+  88%   88% /   88%   87% /  47%  MIDAS 코스피액티브
+largest difference from stored values (up, down, win rate): 0.0e+00
+
+[Ratios near 1] up > 1 and down < 1
+  up 1.0023 down 0.9989  TIGER 200
+  up 1.0487 down 0.9001  RISE ESG사회책임투자
+
+[Weight of one month] drop the largest months one at a time (low vol)
+  all months        up 35% down 16%
+  without 2026-05 (up month +34.9%) → up 41% down 16%
+  without 2026-07 (down month -21.3%) → up 35% down 21%
+
+[Window length] win rate 126 / 252 / 504 days (number of 252-day windows)
+  79% / 83% / 98%  (948)  TIGER 200
+  58% / 45% / 59%  (948)  TIGER 로우볼
+  62% / 61% / 72%  (948)  PLUS 고배당주
+  65% / 71% / 84%  (948)  RISE ESG사회책임투자
+
+win rate 60% or more: 6, 40% or less: 4, between 40 and 60%: 6

@@ -1,0 +1,30 @@
+data as of 2026-11-23 · top 100 by weight · prices are won closing prices ÷ 1350
+starting value: slider 10.3 → exp = $29,733 = KRW 40.14M, 50 stocks
+  target deviation 16.8% · leftover cash KRW 6.75M · stocks that cannot be bought 17
+  deviation minus cash share = 5.55e-17  (rounding down only, so they are equal)
+  three unbuyable stocks with the largest target amounts:
+    Samsung Electro-Mechanics: target KRW 764,059 < 1 share KRW 774,000
+    Hanwha Aerospace: target KRW 350,567 < 1 share KRW 605,000
+    SK: target KRW 292,124 < 1 share KRW 462,000
+
+enlarging the account (50 stocks)
+    KRW 6.64M  dev.  44.3%  cash KRW 2.94M  unbuyable 43
+   KRW 18.04M  dev.  25.6%  cash KRW 4.61M  unbuyable 30
+   KRW 40.14M  dev.  16.8%  cash KRW 6.75M  unbuyable 17
+     KRW 133M  dev.   5.3%  cash KRW 7.06M  unbuyable  2
+     KRW 362M  dev.   2.5%  cash KRW 9.15M  unbuyable  1
+   KRW 1,203M  dev.   0.6%  cash KRW 7.40M  unbuyable  0
+
+changing the number of stocks at KRW 40.14M
+   10 stocks  deviation   3.0%  unbuyable  0
+   20 stocks  deviation   7.4%  unbuyable  2
+   30 stocks  deviation  11.6%  unbuyable  7
+   50 stocks  deviation  16.8%  unbuyable 17
+   75 stocks  deviation  17.3%  unbuyable 31
+  100 stocks  deviation  18.1%  unbuyable 50
+
+account that keeps the deviation below 5%
+   10 stocks: KRW 54.18M
+   30 stocks: KRW 121M
+   50 stocks: KRW 140M
+  100 stocks: KRW 220M

@@ -1,0 +1,11 @@
+risk-free 2.78% · Sharpe in the performance table (5 years, daily) 0.53
+KODEX 200 Sharpe (with risk-free subtracted / not subtracted)
+  0.60 / 0.70  full 5 years weekly, from 2021-11-26
+  0.85 / 0.94  after 52 weeks (builder), from 2022-11-25
+  1.22 / 1.30  last 104 weeks (unbundling editor), from 2024-11-22
+gap 0.85 → 1.30: +0.44 = period +0.37 + definition (risk-free not subtracted) +0.07
+
+188 index weights: min 0.00% max 33.74%
+  slider ends 0.00% to 1.70%
+  stocks above the upper end: Samsung Electronics 33.74%, SK Hynix 24.16%, KB Financial 1.83% · below the lower end 0
+  just switching the condition on (both ends unchanged) keeps 185 of 188 stocks; weight dropped 59.7%

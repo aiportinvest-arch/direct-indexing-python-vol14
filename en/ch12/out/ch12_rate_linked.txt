@@ -1,0 +1,15 @@
+yearly constant edge giving the same after-tax amount (xDi units), 15y
+rates      loss 5%/yr shrinks 30%/yr
+Korea 0/0         0.00%           0.00%
+Abroad 22/22      0.41%           0.14%
+US 32/20          1.08%           0.27%
+
+is after-tax above the index ETF (fee 0.05%)? (shrinking case)
+Korea 0/0        -2.08%
+Abroad 22/22     -0.16%
+US 32/20         +1.58%
+
+changing the horizon (shrinking case)
+Korea 0/0    5y 0.00%  15y 0.00%  30y 0.00%
+Abroad 22/22 5y 0.10%  15y 0.14%  30y 0.10%
+US 32/20     5y 0.50%  15y 0.27%  30y 0.16%

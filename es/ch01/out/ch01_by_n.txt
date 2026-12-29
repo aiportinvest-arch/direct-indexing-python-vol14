@@ -1,0 +1,28 @@
+datos al 2026-11-23, ventana de 2 años 2024-11-26 ~ 2026-11-20, acciones en el cálculo 197
+   N error anual     peso  correl    a/√N
+  10    16.847%    70.3%  0.9705  27.17%
+  20    13.426%    78.2%  0.9767  19.21%
+  30    11.522%    83.3%  0.9790  15.68%
+  50    10.002%    89.6%  0.9813  12.15%
+  75     9.203%    94.2%  0.9825   9.92%
+ 100     8.926%    96.8%  0.9830   8.59%
+ 125     8.805%    98.3%  0.9832   7.68%
+ 150     8.741%    99.2%  0.9833   7.01%
+ 175     8.714%    99.8%  0.9833   6.49%
+ 197     8.707%   100.0%  0.9833   6.12%
+a = 85.909, inicio del control value=3 → N=50, piso (último N) 8.707%
+
+componentes 199, con precios 199, días hábiles en la ventana de 2 años 483
+acciones con al menos 95% de precios 197 (excluidas 2)
+  N= 10  recalculado  16.847%  guardado  16.847%  igual
+  N= 20  recalculado  13.426%  guardado  13.426%  igual
+  N= 30  recalculado  11.522%  guardado  11.522%  igual
+  N= 50  recalculado  10.002%  guardado  10.002%  igual
+  N= 75  recalculado   9.203%  guardado   9.203%  igual
+  N=100  recalculado   8.926%  guardado   8.926%  igual
+  N=125  recalculado   8.805%  guardado   8.805%  igual
+  N=150  recalculado   8.741%  guardado   8.741%  igual
+  N=175  recalculado   8.714%  guardado   8.714%  igual
+  N=197  recalculado   8.707%  guardado   8.707%  igual
+diferencia máxima 0.000%p
+suma de los pesos de hoy (pesos originales de las 197 acciones) 0.9981, peso de las excluidas 0.0019

@@ -1,0 +1,41 @@
+ventana de 5 años 2021-11-24 ~ 2026-11-23, días de negociación 1199
+sustituto de tasa libre (157450) 2.78% anual, guardado 2.78%
+  Sharpe Sortino  RI      TE    días  ETF
+  0.53   0.77       —      0.0%  1199  KODEX 200
+  0.54   0.78    +0.12     1.5%  1199  TIGER 200
+  0.53   0.77    +0.00     1.7%  1199  RISE 200
+  0.45   0.64    -0.67     6.2%  1199  KODEX 코스피
+  0.23   0.33    -0.80    13.4%  1199  KODEX Top10동일가중
+  0.68   0.96    -0.16    27.4%  1199  파워 고배당저변동성
+  0.69   0.98    -0.20    28.7%  1199  TIGER 로우볼
+  0.62   0.88    +0.28    14.6%  1177  KODEX 모멘텀주
+  0.68   0.95    +0.09    19.2%  1189  TIGER 모멘텀
+  0.56   0.81    -0.03     9.8%  1153  KODEX 우량주
+  0.58   0.83    +0.03    10.1%  1160  KODEX 가치주
+  0.76   1.07    -0.08    26.8%  1199  PLUS 고배당주
+  0.65   0.91    -0.22    27.5%  1199  KODEX 고배당주
+  0.55   0.77    -0.25    24.1%  1199  KODEX 코리아배당성장
+  0.67   0.97    +0.62     9.0%  1199  RISE ESG사회책임투자
+  0.41   0.58    -0.41    10.6%  1199  TIME 코스피액티브
+  0.52   0.74    -0.30     7.0%  1199  MIDAS 코스피액티브
+mayor diferencia con lo guardado (7 métricas × 17 filas): 0.0e+00
+
+[Desglose] exceso medio anual / volatilidad / desviación a la baja
+   12.1% / 17.6% / 12.4%  TIGER 로우볼
+   17.9% / 33.6% / 23.3%  KODEX 200
+  diferencia media anual -5.8%, tracking error 28.7%, ratio de información -0.20
+
+[Supuesto de tasa libre] Sharpe baja vol. / Sharpe KODEX 200
+   0.00% anual: +0.84 / +0.62
+   2.78% anual: +0.69 / +0.53
+   5.00% anual: +0.56 / +0.47
+   8.00% anual: +0.39 / +0.38
+  10.00% anual: +0.28 / +0.32
+
+[Anualización] acumulado 2.0486x: fórmula de 252 días 16.3%, calendario de 5.00 años 15.4%
+
+[Días vacíos] rendimientos perdidos, compuesto → razón de precios, diferencia de Sharpe guardada → rellenada
+  22 días  2.404 → 2.264x  +0.087 → +0.044  KODEX 모멘텀주
+  10 días  2.388 → 2.404x  +0.147 → +0.148  TIGER 모멘텀
+  46 días  2.081 → 2.111x  +0.030 → +0.024  KODEX 우량주
+  39 días  2.124 → 2.142x  +0.049 → +0.042  KODEX 가치주

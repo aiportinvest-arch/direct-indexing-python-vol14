@@ -1,0 +1,11 @@
+mean of 200 synthetic markets (200 stocks, 5 years, expected return 6% a year, volatility 40% a year)
+  share delisted within 5 years             25.4%
+  true return buying all 200 at the start   6.1% a year
+  return seeing only the survivors          11.1% a year  (survivorship bias +4.9%p)
+  only the larger half of those, today      21.1% a year  (with look-ahead +14.9%p)
+
+survivorship bias also grows with volatility
+  volatility 20%: delisted  0.6%, survivorship bias +0.1%p
+  volatility 30%: delisted  8.7%, survivorship bias +1.5%p
+  volatility 40%: delisted 25.4%, survivorship bias +4.9%p
+  volatility 50%: delisted 42.1%, survivorship bias +9.5%p

@@ -1,0 +1,25 @@
+2021-11-26 to 2026-11-20, 188 stocks, KODEX 200 16.8% a year
+
+ annual  vs idx   what was carried back
+   34.1%    +17.3%p   today's weights, all 188 stocks
+   37.3%    +20.5%p   today's top 10 by weight
+   13.4%     -3.4%p   188 stocks equal weight
+   28.2%    +11.4%p   today's top 10, equal weight
+
+five groups in order of today's weight (KODEX 200 is 2.18x)
+  group    weight   median   stocks above KODEX
+  1  38 stocks   86.9%   2.42x    53%
+  2  38 stocks    8.0%   2.02x    45%
+  3  38 stocks    3.2%   1.49x    21%
+  4  37 stocks    1.4%   0.71x    14%
+  5  37 stocks    0.5%   0.72x     0%
+
+rolling weights back five years (assumes fixed share counts)
+  Samsung Electronics: today 35.1% ← 5 years ago 27.2% (2.8x in 5 years)
+  SK Hynix: today 25.1% ← 5 years ago 5.4% (10.2x in 5 years)
+  KB Financial: today 1.9% ← 5 years ago 1.2% (3.5x in 5 years)
+  Samsung Electro-Mechanics: today 1.8% ← 5 years ago 0.8% (4.8x in 5 years)
+  bought at these estimated weights and left alone: 17.0% a year (+0.2%p vs KODEX 200)
+
+2-year excess returns stored by screen 01 (values carrying a do-not-interpret tag)
+  N=10 +39.1%p  N=50 +26.2%p  N=100 +22.8%p  N=197 +21.1%p

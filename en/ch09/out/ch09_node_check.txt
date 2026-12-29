@@ -1,0 +1,9 @@
+61 input sets (11 of them ignore the rule)
+largest relative difference, Python vs screen function: 6e-14
+screen result at the start values (dollars)
+  realized loss 76,685.92
+  tax saved 16,870.90
+  tax later 16,870.90
+  trading cost 755.38
+  net effect -755.38
+largest difference, old sim vs overlaid sim: 0e+00 dollars

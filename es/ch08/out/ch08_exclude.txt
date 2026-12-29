@@ -1,0 +1,37 @@
+piso (sin quitar nada) 8.707%
+exclusión sola        peso%  recalc.   guard.  sobre piso%p
+  Tecnología inf.     65.21   32.805   32.805   24.10
+  Industria           11.43   10.276   10.276    1.57
+  Finanzas             9.21    9.983    9.983    1.28
+  Consumo discrec.     4.70    9.141    9.141    0.43
+  Salud                2.60    8.896    8.896    0.19
+  Materiales           2.23    8.822        -    0.11
+  Consumo básico       1.87    8.824        -    0.12
+  Energía              1.43    8.804        -    0.10
+  Comunicación         0.97    8.773        -    0.07
+  Otros                0.34    8.717        -    0.01
+  Servicios públ.      0.01    8.708        -    0.00
+
+26 combinaciones, de ellas 10 de dos sectores
+  combinación        peso%    real  pantalla  piso 1 vez
+  Tec·Ind             76.6   35.54    34.38    33.26
+  Tec·Fin             74.4   32.10    34.29    33.17
+  Tec·Disc            69.9   33.23    34.05    32.92
+  Tec·Sal             67.8   32.37    33.99    32.86
+  Ind·Fin             20.6   13.08    14.33    11.38
+  Ind·Disc            16.1   11.42    13.75    10.65
+  Ind·Sal             14.0   10.92    13.59    10.44
+  Fin·Disc            13.9   11.09    13.54    10.36
+  Fin·Sal             11.8   10.63    13.37    10.15
+  Disc·Sal             7.3    9.53    12.76     9.32
+  tres o más sectores: los tres mayores valores reales
+  Tec·Ind·Fin·Disc    90.6   37.07    36.95    33.73
+  Tec·Ind·Disc        81.3   36.94    35.57    33.37
+  Tec·Ind·Disc·Sal    83.9   36.69    36.67    33.42
+
+error absoluto medio%p      pantalla  piso 1 vez
+  todas las comb.   26 casos   2.21     1.63
+  con tecnología    15 casos   1.82     1.63
+  sin tecnología    11 casos   2.75     1.63
+combinaciones donde la pantalla queda por debajo del valor real: 4
+error máximo de los 26 casos con la covarianza 7×7: 1e-12%p

@@ -1,0 +1,23 @@
+2024-11-25 hace 2 años: dos mayores 32.8%, tecnología 38.4%
+2025-11-25 antes de la prueba: dos mayores 41.1%, tecnología 48.0%
+2026-11-20 hoy: dos mayores 58.0%, tecnología 65.2%
+
+tracking error anual en el período de prueba (%)
+(1) pantalla: pesos de hoy, reajuste diario  (réplica completa de 197: 8.17)
+  N=20   N mayores  12.77   estratif.   8.72   optimiz.  19.47
+  N=50   N mayores   8.60   estratif.   8.11   optimiz.  21.70
+  N=100  N mayores   7.95   estratif.   8.12   optimiz.  21.96
+  N=150  N mayores   8.08   estratif.   8.17   optimiz.  21.96
+(2) pesos previos, reajuste diario  (réplica completa de 197: 16.35)
+  N=20   N mayores   8.71   estratif.  15.13   optimiz.  19.47
+  N=50   N mayores  11.92   estratif.  16.01   optimiz.  21.70
+  N=100  N mayores  14.82   estratif.  16.07   optimiz.  21.96
+  N=150  N mayores  15.96   estratif.  16.04   optimiz.  21.96
+(3) pesos previos, comprar y mantener  (réplica completa de 197: 6.27)
+  N=20   N mayores  12.01   estratif.   7.04   optimiz.   9.34
+  N=50   N mayores   7.41   estratif.   6.74   optimiz.   9.86
+  N=100  N mayores   6.23   estratif.   6.37   optimiz.   9.84
+  N=150  N mayores   6.23   estratif.   6.30   optimiz.   9.84
+
+tres días de mayor variación diaria de KODEX 200 en la prueba
+  2026-07-31 +24.2%, 2026-03-04 -12.5%, 2026-07-28 -11.2%

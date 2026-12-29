@@ -1,0 +1,25 @@
+candidate log 42 rows → 16 ETFs re-picked by the rules, same as the saved list
+
+type            max scanned short hist. picked
+같은 지수 ETF(점검)      2    2      0     2
+다른 시장 지수 ETF       1    1      0     1
+동일가중               1    1      0     1
+저변동                2    3      1     2
+모멘텀                2    2      0     2
+퀄리티                1    1      0     1
+가치                 1    3      2     1
+배당                 2    3      1     2
+배당 성장              1    3      2     1
+ESG                1    1      0     1
+액티브(국내 주식)         2   10      8     2
+액티브(옵션 인컴)         1   12     12     0
+net asset floor 100 (100M won): 16 ETFs, empty types 1
+net asset floor 200 (100M won): 14 ETFs, empty types 1
+net asset floor 500 (100M won): 9 ETFs, empty types 6
+  (dropped when the floor is raised to 500: KODEX Top10동일가중, 파워 고배당저변동성, TIGER 로우볼, KODEX 모멘텀주, TIGER 모멘텀, KODEX 우량주, KODEX 가치주)
+
+seal hash recomputed 5cbc48552d16ec08…  stored 5cbc48552d16ec08…  same
+rule sentence inside the hash: 유형별 시가총액 최대 1개(같은 지수는 최대 2개)
+is the keyword rule table inside the hash: False
+types with a maximum of 2: 같은 지수 ETF(점검), 저변동, 모멘텀, 배당, 액티브(국내 주식)
+seal time written in the file: 2026-11-23T14:27:47

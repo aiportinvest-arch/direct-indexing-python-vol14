@@ -1,0 +1,25 @@
+cells where the two formulas differ: 0 / 6161
+
+(amounts in units of KRW 10,000)
+ gain  loss  taxable    tax    saved  per 1 of loss
+ 1500   500      750   165.0    110.0        0.220
+ 1500     0     1250   275.0      0.0 
+  400   500        0     0.0     33.0        0.066
+  400   150        0     0.0     33.0        0.220
+  400  1000        0     0.0     33.0        0.033
+  200   500        0     0.0      0.0        0.000
+ 5000  3000     1750   385.0    660.0        0.220
+
+losses beyond the deduction have nowhere to go that year (gain KRW 15M)
+  loss KRW   0.0M → tax saved KRW 0.00M
+  loss KRW   5.0M → tax saved KRW 1.10M
+  loss KRW  10.0M → tax saved KRW 2.20M
+  loss KRW  12.5M → tax saved KRW 2.75M
+  loss KRW  15.0M → tax saved KRW 2.75M
+  loss KRW  30.0M → tax saved KRW 2.75M
+
+difference between a KRW 2.5M and a KRW 2.7M deduction (the switching-cost screen's step)
+  gain KRW    2.0M: KRW 0.000M / 0.000M  difference KRW 0.000M
+  gain KRW    2.6M: KRW 0.022M / 0.000M  difference KRW 0.022M
+  gain KRW   10.0M: KRW 1.650M / 1.606M  difference KRW 0.044M
+  gain KRW  270.0M: KRW 58.850M / 58.806M  difference KRW 0.044M

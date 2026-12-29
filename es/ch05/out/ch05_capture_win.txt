@@ -1,0 +1,38 @@
+meses 61: meses al alza 32, meses a la baja 29
+el primer mes tiene 5 días desde 2021-11-24, el último mes llega a 2026-11-23
+
+mensual alza baja / diaria alza baja / acierto  ETF
+ 100%  100% /   99%   99% /  83%  TIGER 200
+ 100%  100% /  100%   99% /  60%  RISE 200
+  90%   94% /   89%   90% /  40%  KODEX 코스피
+  86%  105% /   87%   92% /  21%  KODEX Top10동일가중
+  44%   26% /   47%   43% /  49%  파워 고배당저변동성
+  35%   16% /   38%   34% /  45%  TIGER 로우볼
+ 113%  107% /   96%   93% /  71%  KODEX 모멘텀주
+  82%   65% /   73%   68% /  66%  TIGER 모멘텀
+  99%   97% /   92%   91% /  47%  KODEX 우량주
+  91%   86% /   88%   87% /  28%  KODEX 가치주
+  47%   24% /   47%   41% /  61%  PLUS 고배당주
+  38%   20% /   39%   35% /  43%  KODEX 고배당주
+  52%   43% /   55%   53% /  57%  KODEX 코리아배당성장
+ 105%   90% /  101%   97% /  71%  RISE ESG사회책임투자
+  93%  100% /   90%   92% /  29%  TIME 코스피액티브
+  88%   88% /   88%   87% /  47%  MIDAS 코스피액티브
+mayor diferencia con lo guardado (alza, baja, acierto): 0.0e+00
+
+[Razones cercanas a 1] alza > 1 y baja < 1
+  alza 1.0023 baja 0.9989  TIGER 200
+  alza 1.0487 baja 0.9001  RISE ESG사회책임투자
+
+[Peso de un mes] quitar uno a uno los meses más movidos (baja vol.)
+  todos los meses   alza 35% baja 16%
+  sin 2026-05 (mes al alza +34.9%) → alza 41% baja 16%
+  sin 2026-07 (mes a la baja -21.3%) → alza 35% baja 21%
+
+[Largo de ventana] acierto a 126 / 252 / 504 días (número de ventanas de 252 días)
+  79% / 83% / 98%  (948)  TIGER 200
+  58% / 45% / 59%  (948)  TIGER 로우볼
+  62% / 61% / 72%  (948)  PLUS 고배당주
+  65% / 71% / 84%  (948)  RISE ESG사회책임투자
+
+acierto de 60% o más: 6, de 40% o menos: 4, entre 40 y 60%: 6

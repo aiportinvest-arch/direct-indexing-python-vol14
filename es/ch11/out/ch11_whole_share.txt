@@ -1,0 +1,33 @@
+datos al 2026-11-23, 100 mayores por peso, US$1 = KRW 1,350
+estado inicial: cuenta KRW 26.91M, 50 acciones → desv. 20.43%
+  efectivo KRW 5.50M (20.43%), no se pueden comprar: 24
+    falta 2.21%p: SK hynix (1 acción KRW 1.11M)
+    falta 1.90%p: Samsung Electro-Mech. (1 acción KRW 0.77M)
+    falta 1.09%p: Samsung SDI (1 acción KRW 0.40M)
+    falta 0.88%p: Hyundai Mobis (1 acción KRW 0.32M)
+
+ctl       cuenta     desv.  no |  de a una   efec.
+8.5    KRW 6.64M    44.27%  43 |    24.97%   0.09%
+9.5   KRW 18.04M    25.55%  30 |    12.87%   0.03%
+9.9   KRW 26.91M    20.43%  24 |     8.80%   0.02%
+10.5  KRW 49.03M    13.55%  12 |     4.19%   0.00%
+11.0  KRW 80.83M     7.44%   3 |     3.55%   0.00%
+12.0 KRW 219.72M     2.70%   1 |     1.16%   0.00%
+13.1 KRW 660.07M     0.94%   0 |     0.47%   0.00%
+
+según el número de acciones (cuentas KRW 26.91M / KRW 220M)
+  N=10     6.75% (no compra  1)  /  0.80% (0)
+  N=20    12.63% (no compra  6)  /  1.33% (0)
+  N=30    13.70% (no compra 11)  /  1.85% (0)
+  N=50    20.43% (no compra 24)  /  2.70% (1)
+  N=75    22.87% (no compra 43)  /  4.07% (4)
+  N=100   23.71% (no compra 65)  /  4.63% (9)
+
+desde estos montos la desviación no vuelve a superar el límite (50)
+    10% o menos: desde KRW 69.57M
+     5% o menos: desde KRW 144.37M
+     2% o menos: desde KRW 404.38M
+     1% o menos: desde KRW 839.12M
+
+estado inicial de la pantalla 'por tamaño' (KRW 40.14M)
+  desv. 16.8%, efectivo KRW 6.75M, no compra 17

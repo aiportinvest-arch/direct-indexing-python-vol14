@@ -1,0 +1,19 @@
+tabla de textos en coreano: 34 líneas; rótulos de monto mínimo con K: 0
+regla con k minúscula en el código: True | regla con K mayúscula: False
+
+texto original → tras la sustitución (pantalla en coreano hoy)
+$0K → 0만 원K  (debía decir: 0만 원)
+$250K → 34만 원K  (debía decir: 3.38억 원)
+Mi cuenta $5.0K → Mi cuenta 1만 원.0K  (debía decir: 675만 원)
+Mi cuenta $20.0K → Mi cuenta 3만 원.0K  (debía decir: 2,700만 원)
+Mi cuenta $100.0K → Mi cuenta 14만 원.0K  (debía decir: 1.35억 원)
+$1,000 → 135만 원  (debía decir: 135만 원)
+$100,000 → 1.35억 원  (debía decir: 1.35억 원)
+
+con la regla corregida
+$0K → 0만 원
+$250K → 3.38억 원
+Mi cuenta $5.0K → Mi cuenta 675만 원
+Mi cuenta $20.0K → Mi cuenta 2,700만 원
+$1.85 → 1,850원
+$1,000 → 135만 원

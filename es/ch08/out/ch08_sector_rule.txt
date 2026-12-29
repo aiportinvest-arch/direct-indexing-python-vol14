@@ -1,0 +1,33 @@
+199 acciones, 52 subsectores, 0 acciones difieren del sector guardado
+
+subsectores que coinciden con dos o más sectores grandes (gana el primero)
+  Equipo eléctrico 1.25%: Tecnología inf.(Equipo eléctrico) > Industria(eléctrico)
+  Autopartes 1.16%: Industria(Autopartes) > Consumo discrec.(automóvil)
+  Eléctricas 0.40%: Industria(eléctrico) > Servicios públ.(servicio públ.)
+  Comercio y distribución 0.12%: Industria(comercio) > Consumo básico(venta)
+  Gas 0.06%: Energía(gas) > Servicios públ.(servicio públ.)
+
+acciones sin ninguna palabra que quedan en 'Otros'
+  Electrodomésticos: Coway (0.23%)
+  Servicios comerciales: S-1 (0.10%)
+  Equipo médico: SD Biosensor (0.01%)
+  Teléfonos móviles: Young Poong (0.00%)
+
+lugares donde el nombre por sí solo confunde
+  KEPCO: Eléctricas → Industria (0.32%)
+  KOGAS: Gas → Energía (0.06%)
+  Korea District Heating: Multiservicios → Servicios públ. (0.01%)
+  NAVER: Medios interactivos → Consumo discrec. (0.85%)
+  Kakao: Medios interactivos → Consumo discrec. (0.42%)
+  LG Energy Solution: Productos eléctricos → Industria (0.59%)
+  SK Square: Semiconductores → Tecnología inf. (2.45%)
+
+peso sectorial% al mover las cuatro    con regla    movido
+  Tecnología inf.                    65.23    63.98
+  Industria                          11.41    12.26
+  Consumo discrec.                    4.69     3.42
+  Salud                               2.59     2.60
+  Energía                             1.43     1.37
+  Comunicación                        0.97     2.24
+  Otros                               0.34     0.33
+  Servicios públ.                     0.01     0.47

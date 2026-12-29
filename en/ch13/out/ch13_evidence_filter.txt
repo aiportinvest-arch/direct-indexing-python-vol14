@@ -1,0 +1,18 @@
+research table: 7 rows
+  chip All         screen 7 rows  exact match 7 rows
+  chip Outperf.    screen 2 rows  exact match 1 rows
+     wrongly kept: [('Our calculation (this site)', 'No evidence of outperformance')]
+  chip Conditional screen 2 rows  exact match 2 rows
+  chip Underperf.  screen 3 rows  exact match 3 rows
+
+names in the source line: ['AQR', 'MSCI', 'CDAR', 'FPA', 'BYU', 'FINRA']
+first words in table    : ['Chaudhuri', 'AQR', 'AQR', 'BYU', 'CDAR', 'FINRA', 'Our']
+only in the source line : ['MSCI', 'FPA']
+only in the table       : ['Chaudhuri', 'Our']
+
+nature of the sources, judged from the notes column
+  nature not stated in notes: 2 rows ['Chaudhuri', 'BYU']
+  provider: 2 rows ['AQR', 'AQR']
+  university center: 1 rows ['CDAR']
+  educational material: 1 rows ['FINRA']
+  this site: 1 rows ['Our']

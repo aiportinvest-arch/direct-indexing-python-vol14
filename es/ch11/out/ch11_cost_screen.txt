@@ -1,0 +1,26 @@
+estado inicial (KRW 270M, 5pb, trimestral, 5%)
+  costo de operación KRW 0.054M(0.02%), ventas/año KRW 54.000M
+  impuestos KRW 0.108M, total KRW 0.162M(0.06%)
+
+carga anual (% de la inversión, costo+impuestos)
+parte            anual   trimestral      mensual
+    1%     0.001+0.002  0.004+0.008  0.012+0.024
+    5%     0.005+0.010  0.020+0.040  0.060+0.120
+   10%     0.010+0.020  0.040+0.080  0.120+0.240
+   20%     0.020+0.040  0.080+0.160  0.240+0.480
+
+cambiar el costo en pb no cambia el impuesto (trim., 5%)
+   0pb: costo 0.000% + imp. 0.040% = 0.040%
+   5pb: costo 0.020% + imp. 0.040% = 0.060%
+  15pb: costo 0.060% + imp. 0.040% = 0.100%
+  30pb: costo 0.120% + imp. 0.040% = 0.160%
+
+tabla del backtest: volumen (= costo x 10000 / 5)
+y el costo + impuesto anual que genera
+  N=100· -5%: 124 op., vol. 190.5%, año 0.050% + 0.100%
+  N=100·-10%:  66 op., vol.  46.1%, año 0.012% + 0.024%
+  N=197· -5%: 269 op., vol. 191.8%, año 0.050% + 0.100%
+  N=197·-10%: 160 op., vol.  49.5%, año 0.013% + 0.026%
+
+si solo el lote usara 10pb, volumen de la tabla: 190.5% → 381.0% (mal)
+valor del lote en los datos P.rates.cost_bp = 5 (la pantalla no lo lee)

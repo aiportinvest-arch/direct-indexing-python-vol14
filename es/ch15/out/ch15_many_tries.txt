@@ -1,0 +1,29 @@
+Sharpe de KODEX 200 0.85 (tras las primeras 52 semanas)
+
+11 sectores, misma regla (10 mejores por momento de 6 meses, trimestral)
+sector                 acciones tiene  Sharpe regla  Sharpe todas
+Tecnología                 18       10       1.24         1.32
+Finanzas                   21       10       1.04         1.07
+Consumo discrecional       24       10       0.10         0.20
+Salud                      12       10       0.25         0.30
+Industria                  50       10       1.05         0.88
+Materiales                 30       10       0.19        -0.01
+Energía                     7        7       0.21         0.21
+Consumo básico             18       10       0.26         0.53
+Comunicación                3        3       0.60         0.60
+Otros                       4        4      -0.08        -0.08
+Servicios públicos          1        1       0.75         0.75
+sectores sobre KODEX 200: 3 de 11
+
+100 veces 10 al azar de 18 acciones de tecnología
+  media 1.28, máximo 1.62, veces sobre KODEX 200 100
+  Sharpe medio al probar k veces y quedarse con la mejor
+    k=1 1.28  k=5 1.47  k=11 1.53  k=20 1.56  k=50 1.59
+
+100 veces 10 al azar de las 188 acciones
+  media 0.71, máximo 1.34, veces sobre KODEX 200 32
+  Sharpe medio al probar k veces y quedarse con la mejor
+    k=1 0.70  k=5 1.03  k=11 1.14  k=20 1.20  k=50 1.29
+
+probabilidad de que al menos una de k pruebas quede en el 5% superior: 1-0.95^k
+  k=1 5%  k=5 23%  k=11 43%  k=20 64%  k=50 92%

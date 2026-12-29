@@ -1,0 +1,9 @@
+61 juegos de entradas (11 de ellos ignoran la regla)
+máxima diferencia relativa entre Python y la función de pantalla: 6e-14
+resultado de la pantalla con los valores iniciales (dólares)
+  pérdida realizada 76,685.92
+  impuesto ahorrado 16,870.90
+  impuesto posterior 16,870.90
+  costo de operación 755.38
+  efecto neto -755.38
+máxima diferencia entre el sim antiguo y el nuevo: 0e+00 dólares

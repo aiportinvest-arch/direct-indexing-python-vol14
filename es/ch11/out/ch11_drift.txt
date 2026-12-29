@@ -1,0 +1,17 @@
+50 mayores, 2024-11-25~2026-11-20 (1.91 años)
+costo = operación 5pb x2 + impuesto 0.20% a ventas
+
+objetivo    frec.      n   med.   máx.   rot.   costo
+pesos hoy   mensual   24   3.7%   8.8%  49.3%  0.148%
+pesos hoy   trim.      8   6.1%  18.0%  30.3%  0.091%
+pesos hoy   anual      2   9.1%  16.0%   9.5%  0.029%
+iguales     mensual   24   4.2%  12.3%  61.8%  0.186%
+iguales     trim.      8   7.2%  18.6%  34.6%  0.104%
+iguales     anual      2  10.8%  18.4%  11.3%  0.034%
+
+revisar cada mes y volver solo si la brecha supera la banda (iguales)
+  banda    0%: 24 veces, rotación  61.8%, costo 0.186%
+  banda    5%: 13 veces, rotación  48.1%, costo 0.144%
+  banda   10%:  5 veces, rotación  33.0%, costo 0.099%
+
+supuesto de la pantalla (trim., 5%): rotación 20.0%, costo 0.060%

@@ -1,0 +1,25 @@
+2021-11-26 a 2026-11-20, 188 acciones, KODEX 200 16.8% anual
+
+  anual  frente   qué se llevó atrás
+   34.1%    +17.3%p   pesos de hoy, las 188 acciones
+   37.3%    +20.5%p   las 10 de mayor peso hoy
+   13.4%     -3.4%p   188 acciones con peso igual
+   28.2%    +11.4%p   las 10 mayores de hoy, peso igual
+
+cinco grupos por peso de hoy (KODEX 200 es 2.18x)
+  grupo     peso    mediana  sobre KODEX
+  1  38 acc.   86.9%   2.42x    53%
+  2  38 acc.    8.0%   2.02x    45%
+  3  38 acc.    3.2%   1.49x    21%
+  4  37 acc.    1.4%   0.71x    14%
+  5  37 acc.    0.5%   0.72x     0%
+
+retrocediendo los pesos cinco años (acciones fijas)
+  Samsung Electronics: hoy 35.1% ← hace 5 años 27.2% (2.8x en 5 años)
+  SK Hynix: hoy 25.1% ← hace 5 años 5.4% (10.2x en 5 años)
+  KB Financial: hoy 1.9% ← hace 5 años 1.2% (3.5x en 5 años)
+  Samsung Electro-Mechanics: hoy 1.8% ← hace 5 años 0.8% (4.8x en 5 años)
+  comprando con estos pesos estimados sin tocar: 17.0% anual (+0.2%p vs KODEX 200)
+
+excesos a 2 años guardados por la pantalla 01 (con marca de no interpretar)
+  N=10 +39.1%p  N=50 +26.2%p  N=100 +22.8%p  N=197 +21.1%p

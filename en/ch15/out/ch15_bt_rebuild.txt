@@ -1,0 +1,16 @@
+data: 2021-11-26 to 2026-11-20, 261 weeks, 188 stocks (18 in information technology), risk-free 2.78%
+KODEX 200 Sharpe 0.8524
+              cagr     vol      sh     mdd    turn    cost
+Python      0.5670  0.4090  1.2445 -0.5960  1.3298  0.0106
+node orig.  0.5670  0.4090  1.2445 -0.5960  1.3298  0.0106
+
+100 random runs (10 stocks): my Sharpe 1.24 · runs I beat 43
+  median (screen formula s[50]) 1.2949 · mean of the two middle values 1.2948
+  10%-90% range 1.07~1.49 · best 1.62
+  runs above KODEX 200 (0.85) 100 · median return 54.1%
+  largest difference from the node original 1.6e-15
+
+100 random runs (9 stocks): my Sharpe 1.23 · runs I beat 43
+  median (screen formula s[50]) 1.2622 · mean of the two middle values 1.2587
+  10%-90% range 1.07~1.50 · best 1.74
+  runs above KODEX 200 (0.85) 98 · median return 53.6%

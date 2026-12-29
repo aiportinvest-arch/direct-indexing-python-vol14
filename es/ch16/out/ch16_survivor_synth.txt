@@ -1,0 +1,11 @@
+media de 200 mercados sintéticos (200 acciones, 5 años, rendimiento esperado 6% anual, volatilidad 40% anual)
+  proporción retirada en 5 años              25.4%
+  rendimiento real comprando las 200         6.1% anual
+  rendimiento viendo solo supervivientes     11.1% anual  (sesgo de supervivencia +4.9%p)
+  solo la mitad grande de hoy                21.1% anual  (con anticipación +14.9%p)
+
+el sesgo de supervivencia crece con la volatilidad
+  volatilidad 20%: retiradas  0.6%, sesgo de supervivencia +0.1%p
+  volatilidad 30%: retiradas  8.7%, sesgo de supervivencia +1.5%p
+  volatilidad 40%: retiradas 25.4%, sesgo de supervivencia +4.9%p
+  volatilidad 50%: retiradas 42.1%, sesgo de supervivencia +9.5%p

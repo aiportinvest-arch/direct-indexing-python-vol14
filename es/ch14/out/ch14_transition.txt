@@ -1,0 +1,26 @@
+valores iniciales: valor $500,000, costo $300,000, 4 años, 6% anual
+paso del control de exención anual: $1,000
+  minoritario coreano: tasa 0% · etiqueta $0 → control $0 ($0)
+    de una vez $0 · en partes $0 · por año [0, 0, 0, 0]
+  acciones extranjeras: tasa 22% · etiqueta $1,800 → control $2,000 ($2,000)
+    de una vez $43,560 · en partes $52,542 · por año [10560, 12210, 13959, 15813]
+  residente en EE. UU.: tasa 20% · etiqueta $0 → control $0 ($0)
+    de una vez $40,000 · en partes $49,365 · por año [10000, 11500, 13090, 14775]
+
+KRW 2.5M = $1,852
+  impuesto de una vez: $43,593 con KRW 2.5M, $43,560 con el valor del control KRW 2.7M
+
+impuesto en partes descontado a hoy (acciones extranjeras, 22%)
+  descuento   0%: $52,542  frente a de una vez $8,982
+  descuento   3%: $50,043  frente a de una vez $6,483
+  descuento   6%: $47,779  frente a de una vez $4,219
+  descuento   8%: $46,386  frente a de una vez $2,826
+  descuento  10%: $45,077  frente a de una vez $1,517
+
+con rendimiento de 0% solo queda el efecto de usar la exención varias veces
+   2 años: $43,120  ($440 menos que de una vez)
+   4 años: $42,240  ($1,320 menos que de una vez)
+  10 años: $39,600  ($3,960 menos que de una vez)
+
+dinero en mano si se vende todo en el año 4
+  de una vez $524,886 · en partes $528,852 · diferencia $3,966

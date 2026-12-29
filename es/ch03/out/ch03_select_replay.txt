@@ -1,0 +1,25 @@
+registro de candidatos 42 filas → 16 ETF elegidos otra vez por las reglas, igual a la lista guardada
+
+tipo            máx vistos poca hist. elegidos
+같은 지수 ETF(점검)      2    2      0     2
+다른 시장 지수 ETF       1    1      0     1
+동일가중               1    1      0     1
+저변동                2    3      1     2
+모멘텀                2    2      0     2
+퀄리티                1    1      0     1
+가치                 1    3      2     1
+배당                 2    3      1     2
+배당 성장              1    3      2     1
+ESG                1    1      0     1
+액티브(국내 주식)         2   10      8     2
+액티브(옵션 인컴)         1   12     12     0
+piso de patrimonio 100 (100 M wones): 16 ETF, tipos vacíos 1
+piso de patrimonio 200 (100 M wones): 14 ETF, tipos vacíos 1
+piso de patrimonio 500 (100 M wones): 9 ETF, tipos vacíos 6
+  (lo que sale al subir el piso a 500: KODEX Top10동일가중, 파워 고배당저변동성, TIGER 로우볼, KODEX 모멘텀주, TIGER 모멘텀, KODEX 우량주, KODEX 가치주)
+
+hash del sello recalculado 5cbc48552d16ec08…  guardado 5cbc48552d16ec08…  igual
+frase de la regla dentro del hash: 유형별 시가총액 최대 1개(같은 지수는 최대 2개)
+¿está la tabla de palabras clave dentro del hash?: False
+tipos con máximo 2: 같은 지수 ETF(점검), 저변동, 모멘텀, 배당, 액티브(국내 주식)
+hora del sello escrita en el archivo: 2026-11-23T14:27:47

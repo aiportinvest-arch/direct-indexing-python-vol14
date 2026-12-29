@@ -1,0 +1,10 @@
+la ventaja desaparece tras costos (neta): diferencia máxima 6e-17 igual
+escenario después de impuestos (largo 0%): diferencia máxima 1e-10 igual
+escenario después de impuestos (largo 20%): diferencia máxima 1e-10 igual
+escenario después de impuestos (largo 22%): diferencia máxima 1e-10 igual
+tres enfoques (valores finales): diferencia máxima 0e+00 igual
+
+valores de las funciones de pantalla:
+  barras de ventaja neta [0.4, -0.5, -0.3, 0.05, -0.35]
+  después de imp. (22%) KRW 678.42M, KRW 633.32M, KRW 700.11M
+  tres enfoques KRW 528.65M, KRW 502.09M, KRW 531.13M

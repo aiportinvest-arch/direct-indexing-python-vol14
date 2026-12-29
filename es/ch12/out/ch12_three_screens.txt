@@ -1,0 +1,24 @@
+ventaja tras costos: neta -0.35%, comisión de equilibrio -0.05%
+  comisión de equilibrio según la diferencia (ETF 0.05%)
+  diferencia  vent. 0.4%  vent. 0.8%  vent. 1.2%
+     0.00%      +0.45%      +0.85%      +1.25%
+    -0.25%      +0.20%      +0.60%      +1.00%
+    -0.50%      -0.05%      +0.35%      +0.75%
+    -1.00%      -0.55%      -0.15%      +0.25%
+
+tres enfoques, valores iniciales (KRW 270M, 10 años, 7%)
+  ETF índice: -0.05%p/año → KRW 528.65M (vs índice +KRW 0.00M)
+  ETF activo: -0.60%p/año → KRW 502.09M (vs índice -KRW 26.57M)
+  Directo: +0.00%p/año → KRW 531.13M (vs índice +KRW 2.48M)
+  con solo ventaja 0.4, Directo +0.10%p → +KRW 7.46M
+
+escenario neto (KRW 270M, 15 años): Directo - ETF índice
+  tasa larga         vent. 0.4%     vent. 0%   ETF índice
+  0% (nacional)     +KRW 27.33M  -KRW 15.98M  KRW 768.78M
+  20% (EE. UU.)     +KRW 22.21M  -KRW 12.98M  KRW 686.63M
+  22% (exterior)    +KRW 21.70M  -KRW 12.68M  KRW 678.42M
+  con 22%: Activo KRW 633.32M (-KRW 45.10M), Directo KRW 700.11M
+
+ventaja con la que los dos montos netos se igualan (bisección)
+  tasa larga  0%: 5 a. 0.150%, 15 a. 0.150%, 30 a. 0.150%
+  tasa larga 22%: 5 a. 0.150%, 15 a. 0.150%, 30 a. 0.150%

@@ -1,0 +1,21 @@
+net effect by the rate earned on the saved tax
+  0% a year: rates 22%/22% -KRW 1.02M, 32%/20% KRW 11.40M
+  2% a year: rates 22%/22% KRW 1.01M, 32%/20% KRW 14.36M
+  4% a year: rates 22%/22% KRW 3.22M, 32%/20% KRW 17.57M
+  7% a year: rates 22%/22% KRW 6.90M, 32%/20% KRW 22.92M
+rate on saved tax that covers trading cost at 22%/22%: 1.02%
+ignoring timing, rate gap that covers trading cost: 0.99%p
+
+realized loss over seeds 1 to 300
+  minimum KRW 10.70M
+  bottom 10% KRW 44.21M
+  median KRW 86.33M
+  top 10% KRW 124.49M
+  maximum KRW 167.47M
+  seeds with more than seed 7's KRW 103.53M: 76
+
+average over seeds 1 to 100 by loss-sale threshold
+   2%: 360 sales, loss KRW 88.09M, cost KRW 1.15M, cost/loss 1.31%
+   5%: 261 sales, loss KRW 86.44M, cost KRW 0.81M, cost/loss 0.94%
+  10%: 166 sales, loss KRW 82.37M, cost KRW 0.50M, cost/loss 0.60%
+  20%: 84 sales, loss KRW 72.74M, cost KRW 0.23M, cost/loss 0.32%

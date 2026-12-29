@@ -1,0 +1,24 @@
+edge vanishes after costs: net edge -0.35%, breakeven fee -0.05%
+  breakeven fee by pre-tax gap (ETF fee 0.05%)
+  pretax gap  edge 0.4%   edge 0.8%   edge 1.2%
+     0.00%      +0.45%      +0.85%      +1.25%
+    -0.25%      +0.20%      +0.60%      +1.00%
+    -0.50%      -0.05%      +0.35%      +0.75%
+    -1.00%      -0.55%      -0.15%      +0.25%
+
+three approaches, starting values (KRW 270M, 10y, 7%/yr)
+  Index ETF: -0.05%p/yr → KRW 528.65M (vs index +KRW 0.00M)
+  Active ETF: -0.60%p/yr → KRW 502.09M (vs index -KRW 26.57M)
+  Direct: +0.00%p/yr → KRW 531.13M (vs index +KRW 2.48M)
+  with tax gain 0.4 only, Direct +0.10%p → +KRW 7.46M
+
+after-tax scenario (KRW 270M, 15y): Direct - index ETF
+  long-term rate      edge 0.4%      edge 0%    index ETF
+  0% (domestic)     +KRW 27.33M  -KRW 15.98M  KRW 768.78M
+  20% (US chip)     +KRW 22.21M  -KRW 12.98M  KRW 686.63M
+  22% (abroad)      +KRW 21.70M  -KRW 12.68M  KRW 678.42M
+  at 22%: Active KRW 633.32M (-KRW 45.10M), Direct KRW 700.11M
+
+tax edge at which the two after-tax amounts are equal (bisection)
+  long-term rate  0%: 5y 0.150%, 15y 0.150%, 30y 0.150%
+  long-term rate 22%: 5y 0.150%, 15y 0.150%, 30y 0.150%

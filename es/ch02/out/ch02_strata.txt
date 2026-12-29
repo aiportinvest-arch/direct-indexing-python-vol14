@@ -1,0 +1,21 @@
+acciones en el cálculo 197, sectores 11 (n_received de los datos 197)
+
+lugares asignados→acciones incluidas
+sector     peso  accs    N=20    N=50   N=100   N=150
+정보기술   65.2%  20   13→13   33→20   65→20   98→20
+산업재    11.4%  54     2→2     6→6   11→11   17→17
+금융      9.2%  21     2→2     5→5     9→9   14→14
+경기소비재   4.7%  24     1→1     2→2     5→5     7→7
+헬스케어    2.6%  12     1→1     1→1     3→3     4→4
+소재      2.2%  32     1→1     1→1     2→2     3→3
+필수소비재   1.9%  19     1→1     1→1     2→2     3→3
+에너지     1.4%   7     1→1     1→1     1→1     2→2
+통신서비스   1.0%   3     1→1     1→1     1→1     1→1
+기타      0.3%   4     1→1     1→1     1→1     1→1
+유틸리티    0.0%   1     1→1     1→1     1→1     1→1
+total             197      25      40      56      73
+n_strat guardado: [25, 40, 56, 73] → recuento coincide
+lugares perdidos por falta de acciones: [0, 13, 45, 78]
+
+fila 'N=50': N mayores, 50 acciones 8.6%, estratificada 40 acciones 8.11%
+fila 'N=150': N mayores, 150 acciones 8.08%, estratificada 73 acciones 8.17%

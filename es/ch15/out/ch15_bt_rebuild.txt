@@ -1,0 +1,16 @@
+datos: 2021-11-26 a 2026-11-20, 261 semanas, 188 acciones (18 de tecnología), libre de riesgo 2.78%
+Sharpe de KODEX 200 0.8524
+              cagr     vol      sh     mdd    turn    cost
+Python      0.5670  0.4090  1.2445 -0.5960  1.3298  0.0106
+node orig.  0.5670  0.4090  1.2445 -0.5960  1.3298  0.0106
+
+100 selecciones al azar (10 acciones): mi Sharpe 1.24 · veces que gano 43
+  mediana (fórmula de pantalla s[50]) 1.2949 · media de los dos centrales 1.2948
+  rango 10%-90% 1.07~1.49 · máximo 1.62
+  veces sobre KODEX 200 (0.85) 100 · mediana de rendimiento 54.1%
+  diferencia máxima con el original en node 1.6e-15
+
+100 selecciones al azar (9 acciones): mi Sharpe 1.23 · veces que gano 43
+  mediana (fórmula de pantalla s[50]) 1.2622 · media de los dos centrales 1.2587
+  rango 10%-90% 1.07~1.50 · máximo 1.74
+  veces sobre KODEX 200 (0.85) 98 · mediana de rendimiento 53.6%

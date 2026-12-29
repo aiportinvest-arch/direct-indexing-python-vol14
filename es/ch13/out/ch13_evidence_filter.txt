@@ -1,0 +1,18 @@
+tabla de estudios: 7 filas
+  etiqueta Todos       pantalla 7 filas  exacta 7 filas
+  etiqueta Superior    pantalla 2 filas  exacta 1 filas
+     filas de más: [('Nuestro cálculo (este sitio)', 'Sin evidencia de desempeño superior')]
+  etiqueta Condicional pantalla 2 filas  exacta 2 filas
+  etiqueta Inferior    pantalla 3 filas  exacta 3 filas
+
+nombres en la línea de fuentes: ['AQR', 'MSCI', 'CDAR', 'FPA', 'BYU', 'FINRA']
+primera palabra en la tabla   : ['Chaudhuri', 'AQR', 'AQR', 'BYU', 'CDAR', 'Educación', 'Nuestro']
+solo en la línea de fuentes   : ['MSCI', 'FPA']
+solo en la tabla              : ['Chaudhuri', 'Nuestro']
+
+naturaleza de las fuentes según la columna de notas
+  sin naturaleza en las notas: 2 filas ['Chaudhuri', 'BYU']
+  proveedor: 2 filas ['AQR', 'AQR']
+  centro universitario: 1 filas ['CDAR']
+  material educativo: 1 filas ['Educación']
+  este sitio: 1 filas ['Nuestro']

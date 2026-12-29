@@ -1,0 +1,28 @@
+A fact table PROV    8 rows  status: {'Secondary': 7, 'Unverified': 1}
+B bar array M        7 items (thousands of dollars)
+C filter dict mins   6 items (dollars)
+D account-size table 9 rows  (last row is an index ETF)
+
+minimum by provider (thousands of dollars). - = no row in that copy
+                 A       B       C       D
+Fidelity        1/5       1       1       1
+Public            1       1       1       1
+Frec             20      20      20      20
+Schwab          100     100     100     100
+Vanguard        250     250       -     250
+Wealthfront   5/100   5/100   5/100   5/100
+KB Sec.         KRW       -       -     KRW
+NH Inv.         KRW       -       -       -
+
+range of the bar array: $1,000 to $250,000 = KRW 1.35M to KRW 338M
+filter by account size (copy C)
+  $  5,000: 3 cases 
+  $ 20,000: 4 cases 
+  $100,000: 6 cases 
+  $250,000: 6 cases - Vanguard is not in the dict, so it is left out
+  $300,000: 6 cases - Vanguard is not in the dict, so it is left out
+places where the exchange-rate constant 1350 is written:
+  build_site.py: 2
+  update/pipeline_kr/build_data_kr.py: 1
+  assets/kr_panels.js: 1
+  assets/i18n_kr.js: 2

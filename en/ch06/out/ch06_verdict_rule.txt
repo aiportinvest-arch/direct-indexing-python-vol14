@@ -1,0 +1,43 @@
+rows equal to the stored verdict: 16 / 16
+
+Sharpe diff  win   verdict       ETF
+  +0.225   61.5%  outperform    PLUS 고배당주
+  +0.154   44.9%  indistinct    TIGER 로우볼
+  +0.151   49.1%  indistinct    파워 고배당저변동성
+  +0.147   66.4%  outperform    TIGER 모멘텀
+  +0.139   70.6%  outperform    RISE ESG사회책임투자
+  +0.118   42.9%  indistinct    KODEX 고배당주
+  +0.087   70.5%  indistinct    KODEX 모멘텀주
+  +0.049   27.9%  indistinct    KODEX 가치주
+  +0.030   47.5%  indistinct    KODEX 우량주
+  +0.014   57.1%  indistinct    KODEX 코리아배당성장
+  +0.006   83.4%  indistinct    TIGER 200
+  +0.001   60.1%  indistinct    RISE 200
+  -0.012   47.3%  indistinct    MIDAS 코스피액티브
+  -0.080   39.7%  indistinct    KODEX 코스피
+  -0.128   28.6%  underperform  TIME 코스피액티브
+  -0.303   20.7%  underperform  KODEX Top10동일가중
+
+[ETFs meeting only one condition]
+  outperform side: win rate only  TIGER 200
+  outperform side: win rate only  RISE 200
+  underperform side: win rate only  KODEX 코스피
+  outperform side: Sharpe only  파워 고배당저변동성
+  outperform side: Sharpe only  TIGER 로우볼
+  outperform side: win rate only  KODEX 모멘텀주
+  underperform side: win rate only  KODEX 가치주
+  outperform side: Sharpe only  KODEX 고배당주
+
+[Thresholds] Sharpe / win rate → outperform · indistinct · underperform
+  ±0.10 / 60%·40% → 3 · 11 · 2  ← registered
+  ±0.05 / 55%·45% → 4 · 9 · 3
+  ±0.15 / 65%·35% → 0 · 15 · 1
+  ±0.10 / 50%·50% → 3 · 11 · 2
+  ±0.10 / 70%·30% → 1 · 13 · 2
+  ±0.00 / 60%·40% → 6 · 7 · 3
+  ±0.00 / 50%·50% → 7 · 5 · 4
+  outperform at ±0.00 / 60%: TIGER 200, RISE 200, KODEX 모멘텀주, TIGER 모멘텀, PLUS 고배당주, RISE ESG사회책임투자
+
+of 961 slider cells, cells with 3 outperform and 2 underperform: 92 (10%)
+  Sharpe in those cells 0.00~0.12, win rate 50~70%
+  of these, cells with the same ETF names too: 48, Sharpe 0.09~0.12, win rate 50~61%

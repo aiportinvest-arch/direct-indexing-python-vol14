@@ -1,0 +1,19 @@
+Korean string table: 34 lines; minimum-amount labels containing K: 0
+lowercase-k rule in the source: True | uppercase-K rule: False
+
+original text → after substitution (Korea-language screen now)
+$0K → 0만 원K  (meant: 0만 원)
+$250K → 34만 원K  (meant: 3.38억 원)
+My account $5.0K → My account 1만 원.0K  (meant: 675만 원)
+My account $20.0K → My account 3만 원.0K  (meant: 2,700만 원)
+My account $100.0K → My account 14만 원.0K  (meant: 1.35억 원)
+$1,000 → 135만 원  (meant: 135만 원)
+$100,000 → 1.35억 원  (meant: 1.35억 원)
+
+with the fixed rule
+$0K → 0만 원
+$250K → 3.38억 원
+My account $5.0K → My account 675만 원
+My account $20.0K → My account 2,700만 원
+$1.85 → 1,850원
+$1,000 → 135만 원

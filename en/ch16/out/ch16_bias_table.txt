@@ -1,0 +1,17 @@
+checklist 10 rows · impact grades: High 3 · Medium 5 · Unverified 1 · Low 1
+  [single-stock simulations] 4 rows
+    Look-ahead bias (High), Survivorship bias (High), Period characteristics (High), Tax law simplification (Medium)
+  [ETF performance and verdict] 2 rows
+    Arbitrariness of pre-set criteria (Medium), ETF selection (Medium)
+  [both] 2 rows
+    Single period (Medium), Data terms of use (Unverified)
+  [fact and cost screens] 2 rows
+    Fees (Low), Secondary source (Medium)
+
+data status table 7 rows: Available 3 · Not possible 3 · Unverified 1
+rows whose test result starts with '200,': ['Index constituents and weigh', 'Stock prices and dividends (']
+real counts: constituents 199 → stocks with prices 199 → 2-year data 197 → all 5 years 188
+11 stocks dropped from the 5-year pool (latest price start first): Dalba Global(2025-05), LG CNS(2025-02), Sanil Electric(2024-07), HD Hyundai Marine Solution(2024-05), APR(2024-02), EcoPro Materials(2023-11), Doosan Robotics(2023-10), ISU Specialty Chemical(2023-05), OCI(2023-05), LG Energy Solution(2022-01), SK Square(2021-11)
+today's weight of the dropped stocks: 3.8%
+
+text in the ETF selection row: 17 · sealed list 16 + 1 benchmark = 17 · rows in the performance table 17

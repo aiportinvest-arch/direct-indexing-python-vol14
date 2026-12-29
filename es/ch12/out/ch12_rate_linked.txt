@@ -1,0 +1,15 @@
+ventaja constante anual que da el mismo monto neto (unidad xDi), 15 años
+tasas        pérd. 5%   baja 30%/año
+Corea 0/0       0.00%           0.00%
+Ext. 22/22      0.41%           0.14%
+EEUU 32/20      1.08%           0.27%
+
+¿supera al ETF índice (0.05%) después de impuestos? (decreciente)
+Corea 0/0      -2.08%
+Ext. 22/22     -0.16%
+EEUU 32/20     +1.58%
+
+cambiando el plazo (decreciente)
+Corea 0/0  5 a. 0.00%  15 a. 0.00%  30 a. 0.00%
+Ext. 22/22 5 a. 0.10%  15 a. 0.14%  30 a. 0.10%
+EEUU 32/20 5 a. 0.50%  15 a. 0.27%  30 a. 0.16%

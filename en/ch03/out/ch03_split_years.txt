@@ -1,0 +1,15 @@
+Sharpe difference (ETF − KODEX 200), each year up to that month
+          22-11  23-11  24-11  25-11  26-11   5 yr  years ahead
+고배당주      +0.99  +0.19  +1.64  -0.49  -0.61  +0.225  3/5
+모멘텀       +0.86  +0.10  +1.08  +0.12  -0.42  +0.147  4/5
+ESG사회책    -0.03  -0.14  +0.71  -0.21  +0.16  +0.139  2/5
+로우볼       +0.99  -0.29  +1.09  -0.22  -0.38  +0.154  2/5
+코스피액티브    -0.15  -0.33  +0.30  -0.50  -0.15  -0.128  1/5
+KODEX 200 return (%): -18.7, +9.5, +0.9, +66.3, +37.3
+
+share of 1-year returns above KODEX 200
+  고배당주    rolling windows 948, 61.5% (stored 61.5), separate windows 3/5
+  모멘텀     rolling windows 938, 66.4% (stored 66.4), separate windows 4/5
+  ESG사회책  rolling windows 948, 70.6% (stored 70.6), separate windows 3/5
+  로우볼     rolling windows 948, 44.9% (stored 44.9), separate windows 2/5
+  코스피액티브  rolling windows 948, 28.6% (stored 28.6), separate windows 1/5

@@ -1,0 +1,26 @@
+first state (KRW 270M, 5bp, quarterly, 5%)
+  trading cost KRW 0.054M(0.02%), yearly sales KRW 54.000M
+  taxes KRW 0.108M, total KRW 0.162M(0.06%)
+
+yearly burden (% of investment, cost+taxes)
+share           yearly    quarterly      monthly
+    1%     0.001+0.002  0.004+0.008  0.012+0.024
+    5%     0.005+0.010  0.020+0.040  0.060+0.120
+   10%     0.010+0.020  0.040+0.080  0.120+0.240
+   20%     0.020+0.040  0.080+0.160  0.240+0.480
+
+changing the cost bp leaves the tax as is (quarterly, 5%)
+   0bp: cost 0.000% + tax 0.040% = 0.040%
+   5bp: cost 0.020% + tax 0.040% = 0.060%
+  15bp: cost 0.060% + tax 0.040% = 0.100%
+  30bp: cost 0.120% + tax 0.040% = 0.160%
+
+harvest backtest table: trade size (= cost x 10000 / 5)
+and the yearly cost + tax it creates
+  N=100· -5%: 124 trades, size 190.5%, yr 0.050% + 0.100%
+  N=100·-10%:  66 trades, size  46.1%, yr 0.012% + 0.024%
+  N=197· -5%: 269 trades, size 191.8%, yr 0.050% + 0.100%
+  N=197·-10%: 160 trades, size  49.5%, yr 0.013% + 0.026%
+
+if only the batch used 10bp, table trade size: 190.5% → 381.0% (wrong)
+batch value left in the data P.rates.cost_bp = 5 (screen ignores it)

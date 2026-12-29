@@ -1,0 +1,17 @@
+top 50 stocks, 2024-11-25~2026-11-20 (1.91 years)
+cost = trading 5bp x2 + 0.20% tax on sales
+
+target      freq       n   med.    max   turn    cost
+today's wts monthly   24   3.7%   8.8%  49.3%  0.148%
+today's wts quarterly  8   6.1%  18.0%  30.3%  0.091%
+today's wts yearly     2   9.1%  16.0%   9.5%  0.029%
+equal wts   monthly   24   4.2%  12.3%  61.8%  0.186%
+equal wts   quarterly  8   7.2%  18.6%  34.6%  0.104%
+equal wts   yearly     2  10.8%  18.4%  11.3%  0.034%
+
+check monthly, reset only if the gap exceeds the band (equal weights)
+  band    0%: 24 times, turnover  61.8%, cost 0.186%
+  band    5%: 13 times, turnover  48.1%, cost 0.144%
+  band   10%:  5 times, turnover  33.0%, cost 0.099%
+
+screen assumption (quarterly, 5%): turnover 20.0%, cost 0.060%
