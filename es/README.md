@@ -23,7 +23,7 @@ Autor: Jason Lee. Scripts de los experimentos y sus resultados, una carpeta por 
 
 ## Cómo ejecutar
 
-Python 3.10 o posterior; vea requirements.txt. Algunos scripts usan además Node.js.
+Python 3.10 o posterior; vea requirements.txt (los scripts del capítulo 2 necesitan scipy). Algunos scripts usan además Node.js.
 
 ```
 python -B ch01/<script>.py

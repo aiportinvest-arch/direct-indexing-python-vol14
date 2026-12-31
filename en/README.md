@@ -23,7 +23,7 @@ Author: Jason Lee. Experiment scripts and their output, one folder per chapter.
 
 ## Running
 
-Python 3.10 or later; see requirements.txt. Some scripts also call Node.js.
+Python 3.10 or later; see requirements.txt (the Chapter 2 scripts need scipy). Some scripts also call Node.js.
 
 ```
 python -B ch01/<script>.py

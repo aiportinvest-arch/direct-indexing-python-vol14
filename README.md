@@ -27,7 +27,7 @@
 
 ## 실행
 
-환경: Python 3.10 이상(저자 환경 3.13), numpy, pandas 2.2 이상. 일부 스크립트는 Node.js(저자 환경 v24)도 씁니다(`node` 가 PATH 에 있어야 함).
+환경: Python 3.10 이상(저자 환경 3.13), numpy, pandas 2.2 이상, scipy(2장 스크립트). 일부 스크립트는 Node.js(저자 환경 v24)도 씁니다(`node` 가 PATH 에 있어야 함).
 
 ```
 pip install -r requirements.txt
